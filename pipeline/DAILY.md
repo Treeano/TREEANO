@@ -1,0 +1,48 @@
+# WeDo Ecom: nightly content run
+
+Runs at 11 PM Pakistan time. Builds the NEXT day's 3 posts and schedules them in Buffer
+for Instagram @wedoecom0 and Facebook page "We do ecom". The owner approved auto-posting
+with a notification first, so posts are scheduled (not drafts).
+
+## Brand
+- WeDo Ecom (website wedo-ecom.vercel.app): Shopify store design, Meta ads management, AI UGC video ads. One team for store + ads + creatives.
+- Offer: free store + ads audit. CTA everywhere: DM "AUDIT" (Facebook: Message "AUDIT").
+- Audience: Pakistani ecommerce store owners (Shopify, COD, Daraz/Instagram sellers). Later international.
+- Language: Roman Urdu on screen and in captions. Voiceover script in Devanagari Hindustani (the TTS voice reads Devanagari; write English words phonetically, e.g. ऐड्स, ऑर्डर्स, स्टोर).
+- Look: handled by pipeline/brand.py (near-black #0E0E10, maroon W. logo, white Inter, italic Lora accents). Do not change it.
+- Never invent client results, statistics or testimonials. No real people, brands' logos, or copyrighted meme templates.
+
+## What competitors do (re-check occasionally)
+@raisperhar, @theecomdude, @ecomwithabdullaw: near-daily reels, Roman Urdu hooks with money/numbers
+("Rs 50,000", "4 crore"), Q&A ("budget kitna hona chahiye?"), client-vs-agency skits, relatable memes.
+
+## Steps
+1. Setup: attach the repo with the add_repo tool (owner Treeano, repo TREEANO, access push), clone it to
+   /home/claude/treeano, then `pip install --break-system-packages kokoro-onnx soundfile`.
+2. Dates: get current time from Buffer get_account. D = tomorrow's date (Asia/Karachi).
+3. Pick ONE topic for D. Read pipeline/history.json and do not repeat a topic or hook from the last 30 days.
+   Rotate pillars: (a) store/CRO mistakes, (b) Meta ads tips, (c) AI UGC creatives, (d) Pakistani ecommerce
+   reality (COD, returns, "price?" comments, courier), (e) myths vs facts, (f) beginner Q&A.
+   A quick WebSearch for a current ecommerce/Meta-ads talking point is welcome; keep claims general unless sourced.
+4. Write /tmp/spec_D.json in the same shape as pipeline/example_spec.json:
+   - reel: 5-7 scenes, total voiceover about 20-28 s. Scene 1 is the hook (a number, a pain, or a question).
+     Last scene ends with the "btn" item (button text DM "AUDIT"). Styles: big, h, h2, body, num, i, i2, small, sub, btn.
+     Item = [text, style, delay_fraction_of_that_scene's_voice (0-0.8)]. On-screen text <= 8 words per item.
+   - carousel: cover + 4-5 slides (title, body, fix) + CTA slide. cover_lines are 2-3 short lines (<= 12 chars each).
+   - meme: a relatable list or "Client: / Me:" style text meme for store owners. Last line is the punchline.
+   - captions: reel, carousel, meme. Each: hook in first 125 chars, short lines, a comment prompt, the AUDIT CTA,
+     then exactly 5 hashtags (Instagram allows max 5), always including #wedoecom.
+5. Build: `cd /home/claude/treeano/pipeline && PREVIEW=3,10 python3 make_day.py /tmp/spec_D.json /home/claude/treeano/media/D`
+   Look at carousel_01.jpg, one inner slide, meme.jpg and the _preview_*.jpg frames with the Read tool.
+   Fix any overflow or awkward wrap by shortening text and rebuilding. Then delete the _preview_*.jpg files.
+6. Publish media: copy the spec into media/D/spec.json, commit as "Content for D", push to main.
+   Get the commit SHA. Media URL = https://cdn.jsdelivr.net/gh/Treeano/treeano@SHA/media/D/FILE
+7. Schedule in Buffer (organization "My organization", id 6b15dcddf3a4903bccb5a510). Use list_channels to get IDs
+   (Instagram wedoecom0, Facebook page "We do ecom"). mode customScheduled, schedulingType automatic:
+   - 16:00 PKT reel: Instagram type reel, shouldShareToFeed true, isAiGenerated true; Facebook type reel.
+   - 16:20 PKT carousel: all carousel_*.jpg in order as image assets (altText required). Instagram type post; Facebook type post.
+   - 16:40 PKT meme: meme.jpg. Instagram type post; Facebook type post.
+   dueAt format: D T16:00:00+05:00. Check each create_post result has no error.
+8. Append {date, topic, reel_hook, carousel_title, meme_title} to pipeline/history.json, commit, push.
+9. Notify the owner with PushNotification: topic of each post, the 4:00/4:20/4:40 PM times, and that they can
+   edit or delete any of them in the Buffer app before then. If anything failed, say what and what is still needed.
