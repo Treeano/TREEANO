@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "topic": "COD returns: parcel gaya, wapas aa gaya (order confirmation, address, asli photos, delivery time)",
+  "reel": {
+    "button": "DM \"AUDIT\"",
+    "scenes": [
+      {"vo": "ऑर्डर आया, पार्सल गया... और वापस आ गया?",
+       "items": [["Order aaya,", "h", 0], ["parcel gaya...", "h2", 0.3], ["aur wapas aa gaya?", "i2", 0.6]]},
+      {"vo": "सी ओ डी रिटर्न्स चुपचाप आपका प्रॉफ़िट खा रहे हैं।",
+       "items": [["COD returns", "h", 0.1], ["profit kha rahe hain.", "i", 0.5]]},
+      {"vo": "नंबर एक। डिस्पैच से पहले, व्हाट्सऐप पे ऑर्डर कन्फ़र्म करो।",
+       "items": [["1", "num", 0], ["Dispatch se pehle WhatsApp confirm", "body", 0.25]]},
+      {"vo": "नंबर दो। पूरा एड्रेस और लैंडमार्क ज़रूर लो।",
+       "items": [["2", "num", 0], ["Poora address + landmark lo", "body", 0.25]]},
+      {"vo": "नंबर तीन। जो फ़ोटो में दिखाया, वही भेजो।",
+       "items": [["3", "num", 0], ["Jo photo mein dikhaya, wohi bhejo", "body", 0.25]]},
+      {"vo": "नंबर चार। डिलीवरी टाइम पहले ही साफ़ बता दो।",
+       "items": [["4", "num", 0], ["Delivery time pehle saaf batao", "body", 0.25]]},
+      {"vo": "रिटर्न्स कम करने हैं? तो डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
+       "items": [["Returns kam", "h", 0], ["karne hain?", "i", 0.15], ["", "btn", 0.4], ["Free store + ads audit", "sub", 0.7]]}
+    ]
+  },
+  "carousel": {
+    "kicker": "COD + Returns",
+    "cover_lines": ["Parcel gaya,", "wapas aa", "gaya?"],
+    "cover_italic": "Returns profit kha rahe hain.",
+    "cover_sub": "5 cheezein jo COD returns kam karti hain",
+    "slides": [
+      {"title": "Pehle confirm karo", "body": "Order aate hi WhatsApp ya call pe confirm karein. Jo jawab na de, us ka parcel rok lein.", "fix": "Fix: har order dispatch se pehle confirm."},
+      {"title": "Address adhoora", "body": "Sirf \"Gulberg, Lahore\" likha hai? Rider dhoondta rahega aur parcel wapas.", "fix": "Fix: checkout pe landmark ka field add karein."},
+      {"title": "Photo kuch, asal kuch", "body": "Photo mein kuch aur, haath mein kuch aur? Customer parcel wapas kar dega.", "fix": "Fix: asli photos aur saaf size chart lagayein."},
+      {"title": "Delivery ka pata nahi", "body": "Customer ko pata hi nahi parcel kab aayega. Der hui to woh bhool jata hai.", "fix": "Fix: order pe delivery time saaf likhein."},
+      {"title": "Bada order, zero advance", "body": "Mehnge orders pe poora risk aap ka. Ek return kai orders ka profit le jata hai.", "fix": "Fix: bade orders pe thora advance ya call."}
+    ],
+    "cta_lines": ["Returns kam", "karne hain?"],
+    "cta_italic": "Pehle masla pakrein.",
+    "cta_body": "Hum free mein check kar dete hain. Store + ads, dono.",
+    "cta_button": "DM \"AUDIT\""
+  },
+  "meme": {
+    "title": "Har COD seller ki kahani:",
+    "lines": ["Customer: \"Confirm hai, kal bhej do\"", "Hum: same day dispatch", "Rider: \"Sir phone band hai\"", "Customer: \"Maine kab order kiya?\"", "Return charges: hum pe"],
+    "footer": "Tag karo us store owner ko jo ye roz jhelta hai",
+    "numbered": false
+  },
+  "captions": {
+    "reel": "Order aaya, parcel gaya... aur wapas aa gaya? 📦\n\nCOD returns chupchap aapka profit kha rahe hain.\n\n4 cheezein abhi check karein:\n1. Dispatch se pehle WhatsApp pe confirm\n2. Poora address + landmark\n3. Jo photo mein dikhaya, wohi bhejein\n4. Delivery time pehle saaf batayein\n\nAap ke store pe returns ki sab se badi wajah kya hai? Comment mein batayein 👇\n\nFree store + ads audit ke liye DM karein \"AUDIT\".\n\n#wedoecom #codreturns #ecommercepakistan #shopifypakistan #onlinebusinesspakistan",
+    "carousel": "Parcel gaya, wapas aa gaya? Ye 5 cheezein COD returns kam karti hain 👇\n\nSwipe karein aur save kar lein, baad mein kaam aayega.\n\nIn mein se aap kaun si pehle se kar rahe hain? Comment mein number likhein.\n\nApne store ka free store + ads audit chahiye? DM karein \"AUDIT\".\n\n#wedoecom #codorders #ecommercetips #shopifypakistan #pakistanibusiness",
+    "meme": "Har COD seller ki kahani 😅📦\n\n\"Confirm hai, kal bhej do\"... aur phir phone band.\n\nTag karo us store owner ko jo ye roz jhelta hai 👇\n\nReturns kam karne hain? Free store + ads audit ke liye DM karein \"AUDIT\".\n\n#wedoecom #ecommercememes #codlife #pakistaniecommerce #storeowner"
+  }
+}
