@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-09",
+ "topic": "AI UGC video ads: model/shoot ke baghair har hafte naye creatives (hooks test, versions, local andaaz, honest product)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "हर हफ़्ते नए ऐड्स चाहिए... पर मॉडल और शूट का बजट नहीं?",
+    "items": [
+     [
+      "Har hafte",
+      "h",
+      0
+     ],
+     [
+      "naye ads chahiye...",
+      "h2",
+      0.3
+     ],
+     [
+      "par shoot ka budget nahi?",
+      "i2",
+      0.55
+     ]
+    ]
+   },
+   {
+    "vo": "यहाँ काम आते हैं ए आई यू जी सी वीडियो ऐड्स।",
+    "items": [
+     [
+      "Yahan kaam aate hain",
+      "h2",
+      0
+     ],
+     [
+      "AI UGC ads",
+      "i",
+      0.4
+     ]
+    ]
+   },
+   {
+    "vo": "मतलब? आपका असली प्रोडक्ट, ए आई प्रेज़ेंटर, और कस्टमर जैसा अंदाज़।",
+    "items": [
+     [
+      "Aapka asli product",
+      "h",
+      0
+     ],
+     [
+      "+ AI presenter",
+      "h2",
+      0.35
+     ],
+     [
+      "customer jaisa andaaz",
+      "i2",
+      0.65
+     ]
+    ]
+   },
+   {
+    "vo": "फ़ायदा एक। एक ही प्रोडक्ट के कई अलग हुक्स टेस्ट करो।",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Ek product, kai alag hooks test karo",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "फ़ायदा दो। हफ़्तों का शूट नहीं, कुछ दिनों में नए क्रिएटिव्स।",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Hafton ka shoot nahi, dinon mein creatives",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "फ़ायदा तीन। जो ऐड चल जाए, उसी के और वर्ज़न बनाओ।",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Jo ad chal jaye, uske aur versions",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "अपने प्रोडक्ट का ए आई ऐड देखना है? डी एम करो, ऑडिट।",
+    "items": [
+     [
+      "Apne product ka",
+      "h",
+      0
+     ],
+     [
+      "AI ad dekhna hai?",
+      "i",
+      0.2
+     ],
+     [
+      "",
+      "btn",
+      0.45
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "AI UGC Video Ads",
+  "cover_lines": [
+   "Na model,",
+   "na shoot,",
+   "phir bhi ad?"
+  ],
+  "cover_italic": "AI UGC video ads se.",
+  "cover_sub": "5 baatein jo shuru karne se pehle jaan lein",
+  "slides": [
+   {
+    "title": "AI UGC kya hai?",
+    "body": "Aapka asli product, AI presenter ke saath. Video aisi jaise customer khud review de raha ho.",
+    "fix": "Rule: product hamesha asli dikhayein."
+   },
+   {
+    "title": "Hook pehle 3 second mein",
+    "body": "Scroll rokna hai to pehla jumla pain ya sawal ho. Intro mein waqt zaya na karein.",
+    "fix": "Tip: ek video ke kai alag hooks banayein."
+   },
+   {
+    "title": "Ek nahi, kai versions",
+    "body": "Pehle se pata nahi hota kaun sa ad chalega. Isliye har hafte naye creatives test karein.",
+    "fix": "Tip: jeetne wale ad ke naye versions banayein."
+   },
+   {
+    "title": "Local andaaz",
+    "body": "Pakistani customer apni zabaan aur apna lehja sun kar rukta hai. Seedhi, simple baat karein.",
+    "fix": "Tip: price, delivery aur COD video mein batayein."
+   },
+   {
+    "title": "Sach bolein",
+    "body": "AI sirf presenter hai. Product asli ho, aur results jhoote na hon.",
+    "fix": "Rule: jo product mein nahi, wo video mein nahi."
+   }
+  ],
+  "cta_lines": [
+   "Apne product ka",
+   "AI ad"
+  ],
+  "cta_italic": "dekhna hai?",
+  "cta_body": "Free store + ads audit, saath mein AI UGC ideas bhi.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naya ad banwane ki koshish:",
+  "lines": [
+   "Me: naya ad chahiye",
+   "Photographer: next week",
+   "Model: fee double ho gayi",
+   "Editor: Eid ke baad",
+   "Purana ad: main abhi bhi chal raha hoon"
+  ],
+  "footer": "Tag karo us store owner ko jo abhi bhi shoot ka intezar kar raha hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Har hafte naye ads chahiye... par model aur shoot ka budget nahi? 🎬\n\nAI UGC video ads: aapka asli product, AI presenter, customer jaisa andaaz.\n\n3 fayde:\n1. Ek product ke kai alag hooks test karein\n2. Hafton ka shoot nahi, dinon mein naye creatives\n3. Jo ad chal jaye, uske aur versions\n\nAap ne kabhi AI ad try kiya hai? Comment mein batayein 👇\n\nFree store + ads audit ke liye DM karein \"AUDIT\".\n\n#wedoecom #aiugc #metaads #shopifypakistan #ecommercepakistan",
+  "carousel": "Na model, na shoot... phir bhi naya ad? AI UGC shuru karne se pehle ye 5 baatein jaan lein 👇\n\nSwipe karein aur save kar lein.\n\nIn mein se sab se mushkil kaun si lagti hai? Comment mein number likhein.\n\nApne product ka AI ad dekhna hai? DM karein \"AUDIT\" — free store + ads audit ke saath.\n\n#wedoecom #ugcads #adcreatives #shopifypakistan #pakistanibusiness",
+  "meme": "Naya ad banwana = 3 hafte ka intezar 😅🎬\n\nAur purana ad thak kar bhi chal raha hai.\n\nTag karo us store owner ko jo abhi bhi shoot ka intezar kar raha hai 👇\n\nNaye creatives jaldi chahiye? Free store + ads audit ke liye DM karein \"AUDIT\".\n\n#wedoecom #ecommercememes #storeowner #pakistaniecommerce #metaads"
+ }
+}
