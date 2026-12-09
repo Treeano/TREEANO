@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-10",
+ "topic": "Boost button vs Ads Manager: likes aate hain, orders nahi (Sales objective, pixel + CAPI, creative testing, sabar)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "बूस्ट बटन दबाया... लाइक्स आए, पर ऑर्डर्स नहीं?",
+    "items": [
+     [
+      "Boost dabaya...",
+      "h2",
+      0
+     ],
+     [
+      "likes aaye,",
+      "h",
+      0.35
+     ],
+     [
+      "orders nahi?",
+      "i2",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "क्योंकि बूस्ट ज़्यादातर लाइक्स और कमेंट्स लाता है... सेल्स नहीं।",
+    "items": [
+     [
+      "Boost = likes",
+      "h",
+      0.1
+     ],
+     [
+      "sales nahi.",
+      "i",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "सेल्स चाहिए? तो ऐड्स मैनेजर में ये तीन काम करो।",
+    "items": [
+     [
+      "Ads Manager mein",
+      "h2",
+      0
+     ],
+     [
+      "3 kaam karo",
+      "h",
+      0.4
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर एक। ऑब्जेक्टिव सेल्स रखो, एंगेजमेंट नहीं।",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Objective: Sales, engagement nahi",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर दो। पिक्सल लगाओ, ताकि मेटा को पता चले ऑर्डर किसने किया।",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Pixel lagao, taake order track ho",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर तीन। एक नहीं, तीन चार क्रिएटिव्स एक साथ टेस्ट करो।",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "3-4 creatives ek saath test karo",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "सेटअप समझ नहीं आ रहा? डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
+    "items": [
+     [
+      "Setup samajh",
+      "h",
+      0
+     ],
+     [
+      "nahi aa raha?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Meta Ads",
+  "cover_lines": [
+   "Boost se",
+   "likes aaye,",
+   "orders nahi?"
+  ],
+  "cover_italic": "Boost ≠ Ads Manager.",
+  "cover_sub": "4 kaam jo sales ke liye zaroori hain",
+  "slides": [
+   {
+    "title": "Sahi objective",
+    "body": "Boost aksar likes aur comments laata hai. Sale chahiye to objective bhi Sales hona chahiye.",
+    "fix": "Fix: Ads Manager mein Sales objective chunein."
+   },
+   {
+    "title": "Pixel tracking",
+    "body": "Meta ko pata hi nahi ke order kis ne kiya, to wo naye buyers kaise dhoondhe?",
+    "fix": "Fix: Shopify pe Meta pixel + Conversions API lagayein."
+   },
+   {
+    "title": "Creative testing",
+    "body": "Ek post boost kar ke intezaar? Saara budget ek hi ad pe lagana risky hai.",
+    "fix": "Fix: 3-4 creatives ek saath chala kar winner dhoondein."
+   },
+   {
+    "title": "Thora sabar",
+    "body": "Roz budget aur ad badalna = Meta ko har baar dobara seekhna parta hai.",
+    "fix": "Fix: 3-4 din chalne dein, phir numbers dekh kar faisla karein."
+   }
+  ],
+  "cta_lines": [
+   "Pata nahi ads",
+   "mein"
+  ],
+  "cta_italic": "kya galat hai?",
+  "cta_body": "Hum free mein check kar dete hain. Ads + store, dono.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Boost ke baad client:",
+  "lines": [
+   "Client: 500 likes aa gaye!",
+   "Me: orders kitne aaye?",
+   "Client: ...",
+   "Client: likes bhi to hain na?",
+   "Me: likes ka COD nahi aata"
+  ],
+  "footer": "Tag karo us dost ko jo abhi bhi sirf boost dabata hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Boost button dabaya... likes aaye, par orders nahi? 😅\n\nBoost zyada tar likes aur comments laata hai. Sales ke liye Ads Manager mein ye 3 kaam karo:\n\n1. Objective: Sales rakho, engagement nahi\n2. Meta pixel lagao, taake pata chale order kis ne kiya\n3. Ek nahi, 3-4 creatives ek saath test karo\n\nAap abhi boost karte ho ya Ads Manager use karte ho? Comment mein batao 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #metaads #facebookads #shopifypakistan #ecommercepakistan",
+  "carousel": "Boost se likes aaye, orders nahi? Masla budget ka nahi, setup ka hai 👇\n\nSwipe karo, 4 kaam jo sales ke liye zaroori hain:\n✅ Sahi objective\n✅ Pixel tracking\n✅ Creative testing\n✅ Thora sabar\n\nSave kar lo, agla campaign lagane se pehle check karna.\nIn mein se aap kaunsa skip karte ho? Comment mein batao 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #metaads #facebookads #onlinebusinesspakistan #ecommercepakistan",
+  "meme": "500 likes aa gaye! ... aur orders? 🙃\n\nHar store owner ne kabhi na kabhi ye boost wali galti ki hai.\n\nAapka sab se zyada likes wala post kitne orders laaya tha? Sach batao 👇\nUs dost ko tag karo jo abhi bhi sirf boost dabata hai.\n\nLikes nahi, orders chahiye? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #metaads #shopifypakistan #ecommercepakistan"
+ }
+}
