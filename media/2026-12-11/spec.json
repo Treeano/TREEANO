@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-11",
+ "topic": "Ecommerce myths vs facts: followers = sales, sab se sasta jeetega, website ki zaroorat nahi, ek viral ad kaafi hai",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "दस हज़ार फ़ॉलोअर्स... फिर भी सेल्स नहीं?",
+    "items": [
+     [
+      "10K followers...",
+      "h2",
+      0
+     ],
+     [
+      "phir bhi",
+      "h",
+      0.35
+     ],
+     [
+      "sales nahi?",
+      "i2",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "शायद आप भी ई-कॉमर्स के ये तीन मिथ्स मानते हो।",
+    "items": [
+     [
+      "Ecommerce ke",
+      "h",
+      0.1
+     ],
+     [
+      "3 myths",
+      "i",
+      0.55
+     ]
+    ]
+   },
+   {
+    "vo": "मिथ नंबर एक। ज़्यादा फ़ॉलोअर्स, ज़्यादा सेल्स। सच? सेल्स भरोसे और सही ऑफ़र से आती है।",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Zyada followers = zyada sales?",
+      "body",
+      0.2
+     ],
+     [
+      "Sach: sales trust + offer se",
+      "small",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "मिथ नंबर दो। सबसे सस्ता प्राइस रखो, ऑर्डर्स आएँगे। सच? मार्जिन ख़त्म, तो ऐड्स भी बंद।",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Sab se sasta = zyada orders?",
+      "body",
+      0.2
+     ],
+     [
+      "Sach: margin khatam, ads band",
+      "small",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "मिथ नंबर तीन। इंस्टाग्राम पेज काफ़ी है, स्टोर की ज़रूरत नहीं। सच? स्टोर से भरोसा भी मिलता है और ट्रैकिंग भी।",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Sirf Instagram page kaafi hai?",
+      "body",
+      0.2
+     ],
+     [
+      "Sach: store = trust + tracking",
+      "small",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "कौन सा मिथ आप भी मानते थे? डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
+    "items": [
+     [
+      "Kaunsa myth",
+      "h",
+      0
+     ],
+     [
+      "aap bhi maante the?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Myths vs Facts",
+  "cover_lines": [
+   "Ecommerce",
+   "myths vs",
+   "facts"
+  ],
+  "cover_italic": "Kahin aap bhi ye to nahi maante?",
+  "cover_sub": "4 baatein jo har seller ko pata honi chahiye",
+  "slides": [
+   {
+    "title": "Followers = sales?",
+    "body": "Followers zyada hon, phir bhi sale nahi hoti agar offer aur trust na ho.",
+    "fix": "Fact: sahi offer + asli product photos se sale aati hai."
+   },
+   {
+    "title": "Sab se sasta jeetega?",
+    "body": "Price gira diya to margin khatam. Phir ads aur returns ka kharcha kaun uthaye?",
+    "fix": "Fact: sirf price nahi, value dikhayein."
+   },
+   {
+    "title": "Website ki zaroorat nahi?",
+    "body": "Sirf Instagram pe order DM mein atak jata hai, aur tracking bhi nahi hoti.",
+    "fix": "Fact: simple store = trust + pixel + aasaan checkout."
+   },
+   {
+    "title": "Ek viral ad kaafi hai?",
+    "body": "Ek hi ad kuch din baad thak jata hai. Same log, same ad, kam result.",
+    "fix": "Fact: har hafte naye creatives test karte rahein."
+   }
+  ],
+  "cta_lines": [
+   "Kaunsa myth",
+   "aap bhi"
+  ],
+  "cta_italic": "maante the?",
+  "cta_body": "Hum free mein check kar dete hain. Store + ads, dono.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naya seller, pehla din:",
+  "lines": [
+   "Client: 10K followers ho jayein",
+   "Me: phir?",
+   "Client: phir sales khud aayengi",
+   "Me: abhi 2K pe kitni aati hain?",
+   "Client: ...wo alag baat hai"
+  ],
+  "footer": "Tag karo us dost ko jo abhi bhi followers gin raha hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "10K followers... phir bhi sales nahi? 🤔\n\nShayad aap bhi ecommerce ke ye 3 myths maante ho:\n\n1. Zyada followers = zyada sales ❌ Sales trust + sahi offer se aati hai\n2. Sab se sasta price = zyada orders ❌ Margin khatam, ads bhi band\n3. Sirf Instagram page kaafi hai ❌ Store se trust bhi milta hai aur tracking bhi\n\nIn mein se kaunsa myth aap bhi maante the? Comment mein batao 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #shopifypakistan #onlinebusinesspakistan #metaads",
+  "carousel": "Ecommerce myths vs facts: kahin aap bhi ye to nahi maante? 👇\n\nSwipe karo, 4 myths jo sellers ka paisa kha rahe hain:\n❌ Followers = sales\n❌ Sab se sasta jeetega\n❌ Website ki zaroorat nahi\n❌ Ek viral ad kaafi hai\n\nSave kar lo aur us dost ko bhejo jo abhi bhi in pe yaqeen karta hai.\nAap ke hisaab se sab se bara myth kaunsa hai? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #shopifypakistan #onlinebusinesspakistan #ecommercetips",
+  "meme": "\"Bas 10K followers ho jayein, phir sales khud aayengi\" 🙃\n\nHar naye seller ne ye kabhi na kabhi zaroor socha hai.\n\nAap ne pehli sale kitne followers pe ki thi? Sach batao 👇\nUs dost ko tag karo jo abhi bhi followers gin raha hai.\n\nFollowers nahi, orders chahiye? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
