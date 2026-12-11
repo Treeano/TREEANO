@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-12",
+ "topic": "Beginner Q&A: online business shuru karne ke liye budget kitna chahiye? (budget ke 4 hisse: test stock, store + packaging, ads + creatives testing, backup for returns/courier)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "ऑनलाइन बिज़नेस शुरू करना है... पर बजट कितना चाहिए?",
+    "items": [
+     [
+      "Online business",
+      "h2",
+      0
+     ],
+     [
+      "Budget",
+      "big",
+      0.35
+     ],
+     [
+      "kitna chahiye?",
+      "i2",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "सब से बड़ी ग़लती? सारा पैसा स्टॉक पे। बजट के चार हिस्से करो।",
+    "items": [
+     [
+      "Sara paisa",
+      "h",
+      0
+     ],
+     [
+      "stock pe?",
+      "h",
+      0.12
+     ],
+     [
+      "Ghalti.",
+      "i",
+      0.3
+     ],
+     [
+      "Budget ke 4 hisse",
+      "h2",
+      0.6
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर एक। थोड़ा स्टॉक, बस टेस्ट करने जितना।",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Thora stock, sirf test ke liye",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर दो। स्टोर और पैकेजिंग, सिंपल पर भरोसे वाली।",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Simple store, achhi packaging",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर तीन। ऐड्स, कम से कम दो हफ़्ते की टेस्टिंग।",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Ads: 2 hafte ki testing",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "नंबर चार। बैकअप, रिटर्न्स और कूरियर के ख़र्चों के लिए।",
+    "items": [
+     [
+      "4",
+      "num",
+      0
+     ],
+     [
+      "Backup: returns + courier",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "प्लान बना लिया? डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
+    "items": [
+     [
+      "Plan bana liya?",
+      "h",
+      0
+     ],
+     [
+      "Check karwa lo.",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Beginner Q&A",
+  "cover_lines": [
+   "Budget",
+   "kitna",
+   "chahiye?"
+  ],
+  "cover_italic": "Pehle ye 4 hisse samjho.",
+  "cover_sub": "Online business shuru karne se pehle",
+  "slides": [
+   {
+    "title": "Stock: sirf test jitna",
+    "body": "Pehle din hi bara stock mat uthao. Thora maal lo aur dekho kya bikta hai.",
+    "fix": "Fix: chhota batch, phir jo chale usi ka restock."
+   },
+   {
+    "title": "Store + packaging",
+    "body": "Naya customer aap ko nahi jaanta. Saaf store aur achhi packaging trust banati hai.",
+    "fix": "Fix: simple theme, asli photos, clear policies."
+   },
+   {
+    "title": "Ads + creatives",
+    "body": "Pehle hafte hi profit expect karna galat hai. Testing ka budget alag rakho.",
+    "fix": "Fix: kam az kam 2 hafte testing ka paisa."
+   },
+   {
+    "title": "Backup fund",
+    "body": "COD returns, courier charges, delay. Ye kharche aate hi hain.",
+    "fix": "Fix: budget ka ek hissa sirf backup ke liye."
+   }
+  ],
+  "cta_lines": [
+   "Apna budget",
+   "plan"
+  ],
+  "cta_italic": "check karwana hai?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naye seller ka budget plan:",
+  "lines": [
+   "Stock: poora budget",
+   "Store: cousin bana dega",
+   "Ads: \"Boost\" kar denge",
+   "Returns: hon ge hi nahi",
+   "Plan: 1 mahine mein crorepati"
+  ],
+  "footer": "Tag karo us dost ko jiska ye plan hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Online business shuru karna hai... par budget kitna chahiye? 🤔\n\nSab se bari ghalti: sara paisa stock pe laga dena.\nBudget ke 4 hisse karo:\n\n1. Thora stock, sirf test ke liye\n2. Store + packaging, simple par trusted\n3. Ads + creatives, kam az kam 2 hafte testing\n4. Backup, returns aur courier ke liye\n\nAap ne apna budget kaise banta tha? Comment mein batao 👇\n\nPlan check karwana hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #shopifypakistan #onlinebusinesspakistan #ecommercetips",
+  "carousel": "Online business ke liye budget kitna chahiye? Pehle ye 4 hisse samjho 👇\n\n📦 Stock: sirf test jitna\n🛒 Store + packaging\n📣 Ads + creatives (testing ka paisa alag)\n🛟 Backup fund: returns + courier\n\nSave kar lo aur us dost ko bhejo jo business shuru karne wala hai.\nAap kaunsa hissa bhool gaye the? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #shopifypakistan #onlinebusinesspakistan #smallbusinesspakistan",
+  "meme": "Naye seller ka budget plan 😅\n\nStock: poora budget\nAds: \"Boost\" kar denge\nReturns: hon ge hi nahi\n\nSach batao, aap ka pehla plan kaisa tha? 👇\nUs dost ko tag karo jo abhi ye plan bana raha hai.\n\nAsli plan chahiye? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
