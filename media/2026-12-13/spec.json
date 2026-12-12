@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-13",
+ "topic": "Product page ki galtiyan: log product dekhte hain par order nahi karte (asli photos/video, price + delivery + COD clear, size/details, return/exchange policy, asli reviews)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "لوگ پروڈکٹ دیکھتے ہیں... اور بغیر آرڈر کیے چلے جاتے ہیں؟",
+    "items": [
+     [
+      "Product dekha...",
+      "h2",
+      0
+     ],
+     [
+      "Order",
+      "big",
+      0.45
+     ],
+     [
+      "nahi kiya?",
+      "i2",
+      0.65
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_1.mp3"
+   },
+   {
+    "vo": "سچ بتاؤں؟ مسئلہ پروڈکٹ کا نہیں، پروڈکٹ پیج کا ہے۔",
+    "items": [
+     [
+      "Masla product ka",
+      "h",
+      0.2
+     ],
+     [
+      "nahi, page ka hai.",
+      "i",
+      0.6
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_2.mp3"
+   },
+   {
+    "vo": "نمبر ایک۔ اصلی فوٹوز اور ویڈیو، صرف کیٹلاگ والی تصویر نہیں۔",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Asli photos + video, catalog wali nahi",
+      "body",
+      0.22
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_3.mp3"
+   },
+   {
+    "vo": "نمبر دو۔ پرائس، ڈیلیوری ٹائم اور کیش آن ڈیلیوری، سب صاف لکھا ہو۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Price, delivery time, COD: sab clear",
+      "body",
+      0.12
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_4.mp3"
+   },
+   {
+    "vo": "نمبر تین۔ ریٹرن پالیسی اور سائز کی پوری ڈیٹیلز۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Return policy + size ki poori details",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_5.mp3"
+   },
+   {
+    "vo": "کسٹمر جو بھی سوال پوچھے، اس کا جواب پیج پہ ہونا چاہیے۔",
+    "items": [
+     [
+      "Har sawal ka jawab",
+      "h",
+      0
+     ],
+     [
+      "page pe ho.",
+      "i",
+      0.55
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_6.mp3"
+   },
+   {
+    "vo": "اپنا پیج چیک کروانا ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Apna page",
+      "h",
+      0
+     ],
+     [
+      "check karwao.",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.35
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-13/scene_7.mp3"
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Store / CRO",
+  "cover_lines": [
+   "Product",
+   "dekha,",
+   "order nahi?"
+  ],
+  "cover_italic": "Masla product page ka hai.",
+  "cover_sub": "5 cheezein jo har page pe honi chahiye",
+  "slides": [
+   {
+    "title": "Asli photos + video",
+    "body": "Sirf supplier ki catalog photo? Customer sochta hai asal mein kaisa hoga.",
+    "fix": "Fix: apni photos, haath mein product, chhoti video."
+   },
+   {
+    "title": "Price + delivery clear",
+    "body": "Price chhupi ho ya delivery time na likha ho to customer \"price?\" pooch ke chala jata hai.",
+    "fix": "Fix: price, delivery ke din aur COD upar hi likho."
+   },
+   {
+    "title": "Details + size chart",
+    "body": "Size, material, box mein kya milega. Ye na ho to sawal bhi barhte hain aur returns bhi.",
+    "fix": "Fix: size chart aur 3-4 seedhe bullet points."
+   },
+   {
+    "title": "Return / exchange policy",
+    "body": "Naya customer risk lene se darta hai. Policy nazar na aaye to woh ruk jata hai.",
+    "fix": "Fix: simple exchange policy, product ke neeche."
+   },
+   {
+    "title": "Asli reviews",
+    "body": "Naye store pe log pehle doosre customers ki raaye dekhte hain.",
+    "fix": "Fix: asli customers se review aur photo maango."
+   }
+  ],
+  "cta_lines": [
+   "Apna product",
+   "page"
+  ],
+  "cta_italic": "check karwana hai?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Customer ki nazar se:",
+  "lines": [
+   "Photo: catalog wali",
+   "Price: \"DM for price\"",
+   "Delivery: pata nahi",
+   "Return policy: ???",
+   "Customer: \"Baad mein\""
+  ],
+  "footer": "Tag karo us store owner ko jis ka page aisa hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Log product dekhte hain... aur bina order kiye chale jaate hain? 🤔\n\nMasla product ka nahi, product page ka hai.\nYe 3 cheezein abhi check karo:\n\n1. Asli photos + video (sirf catalog wali nahi)\n2. Price, delivery time aur COD, sab clear\n3. Return policy + size ki poori details\n\nAap ke page pe kya missing hai? Comment mein batao 👇\n\nPage check karwana hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #shopifypakistan #ecommercepakistan #onlinebusinesspakistan #ecommercetips",
+  "carousel": "Product dekha, order nahi kiya? Masla aap ke product page ka hai 👇\n\n📸 Asli photos + video\n💰 Price, delivery aur COD clear\n📏 Details + size chart\n🔁 Return / exchange policy\n⭐ Asli reviews\n\nSave kar lo aur apna page aaj hi check karo.\nIn 5 mein se aap ke page pe kitni hain? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #shopifypakistan #ecommercepakistan #onlinebusinesspakistan #smallbusinesspakistan",
+  "meme": "Product page, customer ki nazar se 😅\n\nPhoto: catalog wali\nPrice: \"DM for price\"\nDelivery: pata nahi\nCustomer: \"Baad mein\"\n\nSach batao, aap ke page pe kaunsi line sach hai? 👇\nUs store owner ko tag karo jis ka page aisa hai.\n\nPage theek karwana hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
