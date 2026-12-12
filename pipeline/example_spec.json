@@ -1,48 +1,187 @@
 {
-  "date": "2026-12-07",
-  "topic": "Ads pe paisa, sales zero: store ki 5 galtiyan",
-  "reel": {
-    "button": "DM \"AUDIT\"",
-    "scenes": [
-      {"vo": "पचास हज़ार रुपये ऐड्स पे लगाए... और सिर्फ़ दो ऑर्डर्स?",
-       "items": [["Rs 50,000", "big", 0], ["ads pe lagaye...", "h2", 0.3], ["aur sirf 2 orders?", "i2", 0.58]]},
-      {"vo": "सच बताऊँ? मसला ऐड्स का नहीं था।",
-       "items": [["Masla ads ka", "h", 0.2], ["nahi tha.", "i", 0.6]]},
-      {"vo": "ये तीन चीज़ें अभी चेक करो... और सेव कर लो।",
-       "items": [["Ye 3 cheezein", "h", 0], ["check karo", "h", 0.3], ["(save kar lo)", "small", 0.65]]},
-      {"vo": "नंबर एक। क्या आपका स्टोर तीन सेकंड में लोड होता है?",
-       "items": [["1", "num", 0], ["Store 3 second mein load hota hai?", "body", 0.25]]},
-      {"vo": "नंबर दो। मोबाइल पे चेकआउट स्मूथ है?",
-       "items": [["2", "num", 0], ["Mobile pe checkout smooth hai?", "body", 0.25]]},
-      {"vo": "नंबर तीन। क्या हर हफ़्ते नया ऐड क्रिएटिव टेस्ट हो रहा है?",
-       "items": [["3", "num", 0], ["Har hafte naya ad creative test hota hai?", "body", 0.25]]},
-      {"vo": "एक भी जवाब नहीं है? तो डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
-       "items": [["Ek bhi jawab", "h", 0], ["\"nahi\" hai?", "i", 0.15], ["", "btn", 0.4], ["Free store + ads audit", "sub", 0.7]]}
-    ]
-  },
-  "carousel": {
-    "kicker": "Shopify + Meta Ads",
-    "cover_lines": ["Ads chal", "rahe hain,", "sales zero?"],
-    "cover_italic": "Masla ads ka nahi, store ka hai.",
-    "cover_sub": "5 wajah jo aapki sales kha rahi hain",
-    "slides": [
-      {"title": "Slow store", "body": "Page 3 second mein load nahi hota? Customer ad se aaya aur wapas chala gaya.", "fix": "Fix: images compress karein, faltu apps hatayein."},
-      {"title": "Mobile pe toota hua", "body": "Zyada tar orders phone se aate hain. Mobile pe button chhupa hua = sale khatam.", "fix": "Fix: apne phone pe khud order place kar ke dekhein."}
+ "date": "2026-12-07",
+ "topic": "Ads pe paisa, sales zero: store ki 5 galtiyan",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "पचास हज़ार रुपये ऐड्स पे लगाए... और सिर्फ़ दो ऑर्डर्स?",
+    "items": [
+     [
+      "Rs 50,000",
+      "big",
+      0
+     ],
+     [
+      "ads pe lagaye...",
+      "h2",
+      0.3
+     ],
+     [
+      "aur sirf 2 orders?",
+      "i2",
+      0.58
+     ]
     ],
-    "cta_lines": ["Pata nahi aapke", "store mein"],
-    "cta_italic": "kya masla hai?",
-    "cta_body": "Hum free mein check kar dete hain. Store + ads, dono.",
-    "cta_button": "DM \"AUDIT\""
-  },
-  "meme": {
-    "title": "Pakistani customer ki journey:",
-    "lines": ["Ad dekha", "Comment kiya \"price?\"", "Price caption mein likhi thi", "\"Inbox check karein\"", "Seen kar ke chala gaya"],
-    "footer": "Tag karo us store owner ko jis ke saath ye roz hota hai",
-    "numbered": true
-  },
-  "captions": {
-    "reel": "...",
-    "carousel": "...",
-    "meme": "..."
-  }
+    "audio": "/tmp/vo_D/scene_1.mp3"
+   },
+   {
+    "vo": "सच बताऊँ? मसला ऐड्स का नहीं था।",
+    "items": [
+     [
+      "Masla ads ka",
+      "h",
+      0.2
+     ],
+     [
+      "nahi tha.",
+      "i",
+      0.6
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_2.mp3"
+   },
+   {
+    "vo": "ये तीन चीज़ें अभी चेक करो... और सेव कर लो।",
+    "items": [
+     [
+      "Ye 3 cheezein",
+      "h",
+      0
+     ],
+     [
+      "check karo",
+      "h",
+      0.3
+     ],
+     [
+      "(save kar lo)",
+      "small",
+      0.65
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_3.mp3"
+   },
+   {
+    "vo": "नंबर एक। क्या आपका स्टोर तीन सेकंड में लोड होता है?",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Store 3 second mein load hota hai?",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_4.mp3"
+   },
+   {
+    "vo": "नंबर दो। मोबाइल पे चेकआउट स्मूथ है?",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Mobile pe checkout smooth hai?",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_5.mp3"
+   },
+   {
+    "vo": "नंबर तीन। क्या हर हफ़्ते नया ऐड क्रिएटिव टेस्ट हो रहा है?",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Har hafte naya ad creative test hota hai?",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_6.mp3"
+   },
+   {
+    "vo": "एक भी जवाब नहीं है? तो डी एम करो, ऑडिट... हम फ्री में चेक कर देंगे।",
+    "items": [
+     [
+      "Ek bhi jawab",
+      "h",
+      0
+     ],
+     [
+      "\"nahi\" hai?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ],
+    "audio": "/tmp/vo_D/scene_7.mp3"
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Shopify + Meta Ads",
+  "cover_lines": [
+   "Ads chal",
+   "rahe hain,",
+   "sales zero?"
+  ],
+  "cover_italic": "Masla ads ka nahi, store ka hai.",
+  "cover_sub": "5 wajah jo aapki sales kha rahi hain",
+  "slides": [
+   {
+    "title": "Slow store",
+    "body": "Page 3 second mein load nahi hota? Customer ad se aaya aur wapas chala gaya.",
+    "fix": "Fix: images compress karein, faltu apps hatayein."
+   },
+   {
+    "title": "Mobile pe toota hua",
+    "body": "Zyada tar orders phone se aate hain. Mobile pe button chhupa hua = sale khatam.",
+    "fix": "Fix: apne phone pe khud order place kar ke dekhein."
+   }
+  ],
+  "cta_lines": [
+   "Pata nahi aapke",
+   "store mein"
+  ],
+  "cta_italic": "kya masla hai?",
+  "cta_body": "Hum free mein check kar dete hain. Store + ads, dono.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Pakistani customer ki journey:",
+  "lines": [
+   "Ad dekha",
+   "Comment kiya \"price?\"",
+   "Price caption mein likhi thi",
+   "\"Inbox check karein\"",
+   "Seen kar ke chala gaya"
+  ],
+  "footer": "Tag karo us store owner ko jis ke saath ye roz hota hai",
+  "numbered": true
+ },
+ "captions": {
+  "reel": "...",
+  "carousel": "...",
+  "meme": "..."
+ }
 }

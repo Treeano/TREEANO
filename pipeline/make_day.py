@@ -2,8 +2,8 @@
 
 Usage: python3 make_day.py spec.json OUTDIR
 Writes OUTDIR/reel.mp4, OUTDIR/carousel_01..NN.jpg, OUTDIR/meme.jpg
-Needs: ffmpeg, Pillow, kokoro-onnx, soundfile, numpy. Model files are fetched
-into /tmp/kokoro on first use from the kokoro-onnx GitHub release.
+Needs: ffmpeg, Pillow, soundfile, numpy. Voice: one ElevenLabs mp3 per reel scene
+(scene["audio"]), voice Poiison, made before running this script (see DAILY.md).
 """
 import json, math, os, subprocess, sys
 import numpy as np
@@ -101,22 +101,22 @@ def meme(m):
 
 
 # ---------------------------------------------------------------- voiceover
-def voiceover(lines, voice="hm_omega", speed=1.05):
+def voiceover(scenes):
+    """Join the ElevenLabs voice clips (one per scene, path in scene["audio"]).
+    The owner does not want any built-in/TTS voice, so a missing clip is an error."""
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    md = "/tmp/kokoro"; os.makedirs(md, exist_ok=True)
-    for f in ["kokoro-v1.0.onnx", "voices-v1.0.bin"]:
-        if not os.path.exists(f"{md}/{f}"):
-            subprocess.run(["curl", "-sL", "-m", "600", "-o", f"{md}/{f}",
-                            f"https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/{f}"], check=True)
-    k = Kokoro(f"{md}/kokoro-v1.0.onnx", f"{md}/voices-v1.0.bin")
     SR = 24000; lead, gap, tail = 0.2, 0.25, 1.0
     parts, tm, t = [np.zeros(int(lead * SR))], [], lead
-    for i, ln in enumerate(lines):
-        s, _ = k.create(ln, voice=voice, speed=speed, lang="hi")
+    for i, sc in enumerate(scenes):
+        a = sc.get("audio")
+        if not a or not os.path.exists(a):
+            raise SystemExit(f"scene {i+1}: no ElevenLabs audio file (scene['audio']={a!r}). Do not fall back to TTS.")
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", a, "-ac", "1", "-ar", str(SR),
+                              "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        s = np.frombuffer(raw, dtype=np.float32)
         nz = np.where(np.abs(s) > 0.01)[0]; s = s[max(0, nz[0] - 600): nz[-1] + 1200]
         d = len(s) / SR; start = t; parts.append(s); t += d
-        pad = tail if i == len(lines) - 1 else gap
+        pad = tail if i == len(scenes) - 1 else gap
         parts.append(np.zeros(int(pad * SR))); t += pad
         tm.append({"vo_start": start, "vo_dur": d, "end": t})
     sf.write(f"{OUT}/_vo.wav", np.concatenate(parts).astype(np.float32), SR)
@@ -164,7 +164,7 @@ STY = {
 
 def reel(r):
     W, H, FPS = 1080, 1920, 30
-    tm = voiceover([s["vo"] for s in r["scenes"]])
+    tm = voiceover(r["scenes"])
     music(tm)
     S, prev = [], 0.0
     for x, sc in zip(tm, r["scenes"]):

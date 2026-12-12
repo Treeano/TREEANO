@@ -8,7 +8,8 @@ with a notification first, so posts are scheduled (not drafts).
 - WeDo Ecom (website wedo-ecom.vercel.app): Shopify store design, Meta ads management, AI UGC video ads. One team for store + ads + creatives.
 - Offer: free store + ads audit. CTA everywhere: DM "AUDIT" (Facebook: Message "AUDIT").
 - Audience: Pakistani ecommerce store owners (Shopify, COD, Daraz/Instagram sellers). Later international.
-- Language: Roman Urdu on screen and in captions. Voiceover script in Devanagari Hindustani (the TTS voice reads Devanagari; write English words phonetically, e.g. ऐड्स, ऑर्डर्स, स्टोर).
+- Language: Roman Urdu on screen and in captions. Voiceover script in Urdu script (Nastaliq letters), natural spoken Pakistani Urdu; write English words as Pakistanis say them in Urdu letters (e.g. ایڈز، آرڈرز، سٹور، ڈی ایم کرو، آڈٹ).
+- VOICE (owner's standing instruction, 12 Dec 2026): the reel voice is ALWAYS the ElevenLabs voice "Poiison - Confident Urdu Narrator", voice_id WgrpvVuahbAodURRkpQF, model eleven_v3. Never use Kokoro or any other built-in TTS. If ElevenLabs is not available, do not schedule the reel; schedule the carousel and meme and say so in the notification.
 - Look: handled by pipeline/brand.py (near-black #0E0E10, maroon W. logo, white Inter, italic Lora accents). Do not change it.
 - Never invent client results, statistics or testimonials. No real people, brands' logos, or copyrighted meme templates.
 
@@ -18,7 +19,8 @@ with a notification first, so posts are scheduled (not drafts).
 
 ## Steps
 1. Setup: attach the repo with the add_repo tool (owner Treeano, repo TREEANO, access push), clone it to
-   /home/claude/treeano, then `pip install --break-system-packages kokoro-onnx soundfile`.
+   /home/claude/treeano, then `pip install --break-system-packages soundfile`.
+   Load the ElevenLabs tools with ToolSearch: select:mcp__Elevenlabs_MCP__creative_create_flow,mcp__Elevenlabs_MCP__creative_generate_speech,mcp__Elevenlabs_MCP__creative_get_flow_run_status
 2. Dates: get current time from Buffer get_account. D = tomorrow's date (Asia/Karachi).
 3. Pick ONE topic for D. Read pipeline/history.json and do not repeat a topic or hook from the last 30 days.
    Rotate pillars: (a) store/CRO mistakes, (b) Meta ads tips, (c) AI UGC creatives, (d) Pakistani ecommerce
@@ -32,6 +34,15 @@ with a notification first, so posts are scheduled (not drafts).
    - meme: a relatable list or "Client: / Me:" style text meme for store owners. Last line is the punchline.
    - captions: reel, carousel, meme. Each: hook in first 125 chars, short lines, a comment prompt, the AUDIT CTA,
      then exactly 5 hashtags (Instagram allows max 5), always including #wedoecom.
+4b. Voice (ElevenLabs, spends the owner's credits, about 60-80 per reel):
+   - creative_create_flow with name "WeDo daily reel D". Use that flow_id for every scene.
+   - For each reel scene, ONE call: creative_generate_speech(flow_id, voice_id "WgrpvVuahbAodURRkpQF",
+     model_id "eleven_v3", generations_count 1, prompt = that scene's "vo" line in Urdu script).
+     Never call it again for the same line to "retry"; a second call charges again.
+   - Wait about 20 s, then creative_get_flow_run_status(flow_id, all session_ids). If not all_completed, wait 20 s and
+     check again (max 5 checks). Download each scene's media[].url with
+     `curl -sL -o /tmp/vo_D/scene_N.mp3 "URL"` and put the path in that scene as "audio" in /tmp/spec_D.json.
+   - A failed scene: rewrite that one line slightly shorter and generate it once more; if it fails again, skip the reel.
 5. Build: `cd /home/claude/treeano/pipeline && PREVIEW=3,10 python3 make_day.py /tmp/spec_D.json /home/claude/treeano/media/D`
    Look at carousel_01.jpg, one inner slide, meme.jpg and the _preview_*.jpg frames with the Read tool.
    Fix any overflow or awkward wrap by shortening text and rebuilding. Then delete the _preview_*.jpg files.
