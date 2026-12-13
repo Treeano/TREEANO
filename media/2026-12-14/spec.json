@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-14",
+ "topic": "Roz ad edit karna: Meta ka learning phase baar baar reset (budget ek dum double, targeting/creative roz badalna, 2 din mein faisla, bohat saare ad sets, likes pe judge karna)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {"vo": "روز ایڈ ایڈٹ کرتے ہو؟ اسی لیے رزلٹ نہیں آ رہا۔",
+    "items": [["Roz ad edit", "h", 0], ["karte ho?", "i2", 0.3], ["Isi liye result nahi.", "h2", 0.62]],
+    "audio": "/tmp/vo_2026-12-14/scene_1.mp3"},
+   {"vo": "میٹا پہلے سیکھتا ہے کہ آپ کا کسٹمر کون ہے... اسے لرننگ فیز کہتے ہیں۔",
+    "items": [["Meta pehle", "h", 0], ["seekhta hai", "i", 0.3], ["(learning phase)", "small", 0.65]],
+    "audio": "/tmp/vo_2026-12-14/scene_2.mp3"},
+   {"vo": "اور ہر بڑی ایڈٹ پر... یہ سیکھنا اکثر دوبارہ زیرو سے شروع ہوتا ہے۔",
+    "items": [["Har bari edit pe", "h", 0.1], ["phir se zero.", "i", 0.5]],
+    "audio": "/tmp/vo_2026-12-14/scene_3.mp3"},
+   {"vo": "نمبر ایک۔ بجٹ ایک دم ڈبل مت کرو، آہستہ آہستہ بڑھاؤ۔",
+    "items": [["1", "num", 0], ["Budget ek dum double mat karo", "body", 0.25]],
+    "audio": "/tmp/vo_2026-12-14/scene_4.mp3"},
+   {"vo": "نمبر دو۔ ٹارگٹنگ اور کریئیٹو روز روز مت بدلو۔",
+    "items": [["2", "num", 0], ["Targeting aur creative roz mat badlo", "body", 0.25]],
+    "audio": "/tmp/vo_2026-12-14/scene_5.mp3"},
+   {"vo": "نمبر تین۔ دو دن میں فیصلہ نہیں... کم از کم تین سے پانچ دن دو۔",
+    "items": [["3", "num", 0], ["Faisla 2 din mein nahi, 3-5 din do", "body", 0.25]],
+    "audio": "/tmp/vo_2026-12-14/scene_6.mp3"},
+   {"vo": "ایڈز کا سیٹ اپ چیک کروانا ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [["Setup check", "h", 0], ["karwana hai?", "i", 0.15], ["", "btn", 0.4], ["Free store + ads audit", "sub", 0.7]],
+    "audio": "/tmp/vo_2026-12-14/scene_7.mp3"}
+  ]
+ },
+ "carousel": {
+  "kicker": "Meta Ads",
+  "cover_lines": ["Roz ad", "edit karte", "ho?"],
+  "cover_italic": "Isi liye results nahi aate.",
+  "cover_sub": "5 galtiyan jo learning phase tor deti hain",
+  "slides": [
+   {"title": "Learning phase samjho", "body": "Naye ad set pe Meta pehle seekhta hai ke kaun kharidega. Is dauran results upar neeche hote hain.", "fix": "Fix: pehle 3-5 din chhed chhaad na karo."},
+   {"title": "Roz roz edits", "body": "Targeting, creative ya optimization badli? Learning aksar phir se shuru ho jati hai.", "fix": "Fix: changes ikatthe karo, hafte mein ek baar."},
+   {"title": "Budget ek dum double", "body": "Kal Rs 2,000, aaj seedha Rs 10,000? Itna bara jump algorithm ko hila deta hai.", "fix": "Fix: budget thora thora, kuch din ke gap se barhao."},
+   {"title": "Bohat saare ad sets", "body": "Chhota budget 10 ad sets mein baanto to kisi ko seekhne ka data hi nahi milta.", "fix": "Fix: kam ad sets, har ek ko munasib budget."},
+   {"title": "Likes pe faisla", "body": "Reach aur likes dekh ke ad band? Asal sawal ye hai ke order kitne ka para.", "fix": "Fix: cost per purchase dekho, likes nahi."}
+  ],
+  "cta_lines": ["Ads ka setup", "sahi hai"],
+  "cta_italic": "ya nahi?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naye seller ka ad wala din:",
+  "lines": [
+   "9 baje: ad launch",
+   "11 baje: \"abhi tak order nahi?\"",
+   "1 baje: audience badal di",
+   "3 baje: creative badal diya",
+   "5 baje: budget double",
+   "Raat: \"Meta ads kaam hi nahi karte\""
+  ],
+  "footer": "Tag karo us dost ko jo har ghante ad edit karta hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Roz ad edit karte ho? Isi liye result nahi aa raha 😬\n\nMeta pehle seekhta hai ke aap ka customer kaun hai (learning phase).\nHar bari edit pe ye seekhna aksar phir se zero se shuru.\n\n1. Budget ek dum double mat karo\n2. Targeting aur creative roz mat badlo\n3. Faisla 2 din mein nahi, 3-5 din do\n\nAap din mein kitni baar ad check karte ho? Sach batao 👇\n\nAds ka setup check karwana hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #metaads #facebookads #ecommercepakistan #shopifypakistan",
+  "carousel": "Roz ad edit karte ho? Isi liye results nahi aate 👇\n\n🧠 Learning phase ko waqt do\n✋ Roz roz edits band\n📈 Budget thora thora barhao\n🧩 Kam ad sets, munasib budget\n🛒 Likes nahi, cost per purchase dekho\n\nSave kar lo, agla ad launch karne se pehle kaam aayega.\nIn mein se aap kaunsi galti karte ho? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #metaads #facebookads #ecommercepakistan #onlinebusinesspakistan",
+  "meme": "Naye seller ka ad wala din 😅\n\nSubah launch, dopehar tak 3 edits, shaam ko budget double...\naur raat ko \"Meta ads kaam hi nahi karte\"\n\nSach batao, aap ne kitni baar ye kiya hai? 👇\nUs dost ko tag karo jo har ghante ad edit karta hai.\n\nAds theek chalwane hain? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #metaads #ecommercepakistan #shopifypakistan"
+ }
+}
