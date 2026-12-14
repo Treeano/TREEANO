@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-15",
+ "topic": "DM/inbox pe late reply: customer kahin aur se khareed leta hai (jaldi reply, price + delivery + COD ek message mein, quick replies, asli photos ready, polite follow-up)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "کسٹمر نے ڈی ایم کیا... اور آپ نے پانچ گھنٹے بعد ریپلائی کیا؟",
+    "items": [
+     [
+      "Customer ka DM aaya...",
+      "h",
+      0
+     ],
+     [
+      "aap ne reply kiya",
+      "h2",
+      0.35
+     ],
+     [
+      "5 ghante baad?",
+      "i2",
+      0.6
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_1.mp3"
+   },
+   {
+    "vo": "تب تک وہ کہیں اور سے خرید چکا تھا۔",
+    "items": [
+     [
+      "Tab tak woh",
+      "h",
+      0
+     ],
+     [
+      "kahin aur se le chuka.",
+      "i",
+      0.4
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_2.mp3"
+   },
+   {
+    "vo": "ان باکس بھی سیلز ہے... یہ تین چیزیں ابھی ٹھیک کرو۔",
+    "items": [
+     [
+      "Inbox bhi",
+      "h",
+      0
+     ],
+     [
+      "sales hai.",
+      "i",
+      0.2
+     ],
+     [
+      "(3 cheezein fix karo)",
+      "small",
+      0.55
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_3.mp3"
+   },
+   {
+    "vo": "نمبر ایک۔ جلدی ریپلائی کرو... گھنٹوں بعد نہیں۔",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Jaldi reply karo, ghanton baad nahi",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_4.mp3"
+   },
+   {
+    "vo": "نمبر دو۔ پرائس، ڈیلیوری اور سی او ڈی... سب ایک ہی میسج میں بتاؤ۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Price, delivery, COD: sab ek message mein",
+      "body",
+      0.15
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_5.mp3"
+   },
+   {
+    "vo": "نمبر تین۔ کوئیک ریپلائیز سیٹ کرو، تاکہ ہر بار ٹائپ نہ کرنا پڑے۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Quick replies set karo",
+      "body",
+      0.2
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_6.mp3"
+   },
+   {
+    "vo": "سٹور اور ایڈز میں سیلز کہاں لیک ہو رہی ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Sales kahan",
+      "h",
+      0
+     ],
+     [
+      "leak ho rahi hai?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.5
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.75
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-15/scene_7.mp3"
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Inbox = Sales",
+  "cover_lines": [
+   "DM ka reply",
+   "late,",
+   "order gaya?"
+  ],
+  "cover_italic": "Inbox bhi sales hai.",
+  "cover_sub": "5 cheezein jo DM ko order banati hain",
+  "slides": [
+   {
+    "title": "Late reply",
+    "body": "Customer ne 3 stores ko DM kiya. Jo pehle saaf jawab dega, order usi ka.",
+    "fix": "Fix: ghanton nahi, minutes mein reply ka target rakho."
+   },
+   {
+    "title": "Adha jawab",
+    "body": "\"Price?\" ka jawab sirf \"2,500\"? Phir woh delivery, COD, size alag alag poochta hai.",
+    "fix": "Fix: price + delivery + COD ek hi message mein."
+   },
+   {
+    "title": "Har baar typing",
+    "body": "Roz wohi sawal, wohi jawab. Type karte karte reply late ho jata hai.",
+    "fix": "Fix: quick replies / saved replies bana lo."
+   },
+   {
+    "title": "Photos ready nahi",
+    "body": "Customer asli product dekhna chahta hai, sirf ad wali photo nahi.",
+    "fix": "Fix: asli photos aur chhoti video pehle se ready rakho."
+   },
+   {
+    "title": "Follow-up nahi",
+    "body": "\"Sochta hoon\" keh ke gaya, aur aap ne dobara poocha hi nahi.",
+    "fix": "Fix: agle din ek polite follow-up message."
+   }
+  ],
+  "cta_lines": [
+   "Sales kahan",
+   "leak ho"
+  ],
+  "cta_italic": "rahi hai?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Customer ka DM vs seller ka reply:",
+  "lines": [
+   "2 baje: \"Price?\"",
+   "7 baje: \"Ji 2,500\"",
+   "7:01: \"Delivery charges?\"",
+   "Agle din: \"Ji 200\"",
+   "\"Kahin aur se le liya\""
+  ],
+  "footer": "Tag karo us seller ko jo reply kal karta hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Customer ne DM kiya... aap ne reply 5 ghante baad kiya? 😬\nTab tak woh kahin aur se khareed chuka tha.\n\nInbox bhi sales hai. Ye 3 cheezein abhi fix karo:\n1. Jaldi reply karo, ghanton baad nahi\n2. Price, delivery, COD: sab ek hi message mein\n3. Quick replies set karo\n\nAap DM ka reply kitni der mein karte ho? Sach batao 👇\n\nStore aur ads mein sales kahan leak ho rahi hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "carousel": "DM ka reply late, order gaya? Inbox bhi sales hai 👇\n\n⏱️ Late reply\n💬 Adha jawab (sirf price)\n⌨️ Har baar typing\n📸 Asli photos ready nahi\n🔁 Follow-up nahi\n\nSave kar lo, aaj hi inbox mein kaam aayega.\nIn mein se aap ki sab se bari galti kaunsi hai? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "meme": "Customer ka DM vs seller ka reply 😅\n\n2 baje \"Price?\"... 7 baje \"Ji 2,500\"...\naur agle din customer: \"Le liya kahin aur se\"\n\nSach batao, ye aap ke saath bhi hua hai? 👇\nUs seller ko tag karo jo reply kal karta hai.\n\nSales leak dhoondni hai? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #onlinebusinesspakistan #shopifypakistan"
+ }
+}
