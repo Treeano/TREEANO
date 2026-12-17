@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-18",
+ "topic": "Har waqt discount/sale: 50% OFF ke baad bhi order nahi (bundle, free delivery threshold, asli deadline, value dikhana, margin pehle calculate karna)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "پچاس پرسنٹ آف لگا دیا... پھر بھی آرڈر نہیں آ رہے؟",
+    "items": [
+     [
+      "50% OFF",
+      "big",
+      0
+     ],
+     [
+      "laga diya...",
+      "h2",
+      0.25
+     ],
+     [
+      "phir bhi order nahi?",
+      "i2",
+      0.5
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_1.mp3"
+   },
+   {
+    "vo": "ہر وقت سیل لگی ہو... تو کسٹمر کو وہ سیل لگتی ہی نہیں۔",
+    "items": [
+     [
+      "Har waqt sale?",
+      "h",
+      0
+     ],
+     [
+      "Phir woh sale lagti hi nahi.",
+      "i",
+      0.45
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_2.mp3"
+   },
+   {
+    "vo": "ڈسکاؤنٹ سے پہلے... یہ تین چیزیں آزماؤ۔",
+    "items": [
+     [
+      "Discount se pehle",
+      "h",
+      0
+     ],
+     [
+      "ye 3 cheezein azmao",
+      "i2",
+      0.4
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_3.mp3"
+   },
+   {
+    "vo": "نمبر ایک۔ بنڈل بناؤ... دو چیزیں ساتھ، ایک اچھی پرائس میں۔",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Bundle banao: 2 cheezein, 1 price",
+      "body",
+      0.2
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_4.mp3"
+   },
+   {
+    "vo": "نمبر دو۔ ایک خاص اماؤنٹ کے بعد... ڈیلیوری فری کر دو۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Bare order pe delivery free",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_5.mp3"
+   },
+   {
+    "vo": "نمبر تین۔ سیل لگاؤ تو آخری تاریخ اصلی رکھو... اور اس پر قائم رہو۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Sale ki last date asli rakho",
+      "body",
+      0.2
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_6.mp3"
+   },
+   {
+    "vo": "آپ کے سٹور میں مسئلہ پرائس کا ہے یا کچھ اور؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Masla price ka hai",
+      "h",
+      0
+     ],
+     [
+      "ya kuch aur?",
+      "i",
+      0.2
+     ],
+     [
+      "",
+      "btn",
+      0.5
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.75
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-18/scene_7.mp3"
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Discount ki aadat",
+  "cover_lines": [
+   "50% OFF,",
+   "phir bhi",
+   "order nahi?"
+  ],
+  "cover_italic": "Har waqt sale, sale nahi hoti.",
+  "cover_sub": "5 galtiyan jo discount ko bekaar karti hain",
+  "slides": [
+   {
+    "title": "Nakli last day",
+    "body": "Har hafte \"last day\" dekh kar customer seekh jata hai: jaldi ki zaroorat nahi.",
+    "fix": "Fix: asli last date, phir sale band."
+   },
+   {
+    "title": "Margin ka hisaab",
+    "body": "Discount, delivery, packaging, ads, returns. Sab nikaal ke bacha kya?",
+    "fix": "Fix: pehle hisaab, phir discount."
+   },
+   {
+    "title": "Sirf price ki baat",
+    "body": "Ad mein sirf \"50% OFF\" likha hai. Product kaam kya karta hai, ye kahin nahi.",
+    "fix": "Fix: pehle faida dikhao, phir offer."
+   },
+   {
+    "title": "Seedha price cut",
+    "body": "Har dafa price girana hi offer nahi hota. Order bara karna bhi offer hai.",
+    "fix": "Fix: bundle, ya bare order pe free delivery."
+   },
+   {
+    "title": "Jhooti purani price",
+    "body": "Price pehle barhao, phir kaato? Customer dusre stores bhi dekhta hai, bharosa toot jata hai.",
+    "fix": "Fix: purani price wohi likho jo sach mein thi."
+   }
+  ],
+  "cta_lines": [
+   "Masla price",
+   "ka hai"
+  ],
+  "cta_italic": "ya kuch aur?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Online store ki \"last day\" sale:",
+  "lines": [
+   "Monday: \"Aaj last day!\"",
+   "Wednesday: \"Sale extended!\"",
+   "Friday: \"Final last day!\"",
+   "Sunday: \"Sale wapas aa gayi!\"",
+   "Customer: \"Agle hafte...\""
+  ],
+  "footer": "Tag karo us seller ko jis ki sale kabhi khatam nahi hoti",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "50% OFF laga diya... phir bhi order nahi aa rahe? 🤔\nHar waqt sale lagi ho, to customer ko woh sale lagti hi nahi.\n\nDiscount se pehle ye 3 cheezein azmao:\n1. Bundle banao: 2 cheezein, 1 achi price\n2. Bare order pe delivery free\n3. Sale ki last date asli rakho\n\nAap ke store pe abhi sale lagi hui hai? Haan ya nahi 👇\n\nMasla price ka hai ya kuch aur? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "carousel": "50% OFF, phir bhi order nahi? Ye 5 galtiyan check karo 👇\n\n⏳ Sale jo khatam hi nahi hoti\n🧮 Margin check nahi kiya\n🏷️ Ad mein sirf price ki baat\n✂️ Har dafa seedha price cut\n🚫 Jhooti purani price\n\nSave kar lo, agli sale se pehle kaam aayega.\nAap sab se zyada kaunsa offer chalate ho: discount, bundle ya free delivery? Comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "meme": "\"Aaj last day!\"... har hafte 😅\n\nCustomer bhi ab samajh gaya hai: \"Agle hafte le lunga.\"\n\nSach batao, aap ki sale kitni dafa extend hui hai? 👇\nUs seller ko tag karo jis ki sale kabhi khatam nahi hoti.\n\nOrders kyun nahi aa rahe? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #ecommercememes"
+ }
+}
