@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-19",
+ "topic": "Video ad ka hook: pehle 3 second mein log scroll kar dete hain (logo intro, masla pehle, product in use, screen text without sound, ek video ke 3 hooks)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "آپ کی ویڈیو ایڈ... لوگ دیکھتے ہی سکرول کر دیتے ہیں؟",
+    "items": [
+     [
+      "Ad chala...",
+      "h",
+      0
+     ],
+     [
+      "aur log scroll?",
+      "i2",
+      0.45
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_1.mp3"
+   },
+   {
+    "vo": "مسئلہ اکثر پروڈکٹ کا نہیں... پہلے تین سیکنڈ کا ہوتا ہے۔",
+    "items": [
+     [
+      "Masla aksar",
+      "h",
+      0
+     ],
+     [
+      "pehle 3 second ka hai",
+      "i2",
+      0.45
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_2.mp3"
+   },
+   {
+    "vo": "شروع میں یہ تین چیزیں آزماؤ۔",
+    "items": [
+     [
+      "Ye 3 hooks",
+      "h",
+      0
+     ],
+     [
+      "azmao",
+      "i",
+      0.4
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_3.mp3"
+   },
+   {
+    "vo": "نمبر ایک۔ لوگو نہیں... پہلے کسٹمر کا مسئلہ دکھاؤ۔",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Logo nahi, pehle masla dikhao",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_4.mp3"
+   },
+   {
+    "vo": "نمبر دو۔ پروڈکٹ کو ہاتھ میں... استعمال ہوتے ہوئے دکھاؤ۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Product use hote hue dikhao",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_5.mp3"
+   },
+   {
+    "vo": "نمبر تین۔ ایک ہی ویڈیو کے... تین الگ شروعات ٹیسٹ کرو۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "1 video, 3 alag hooks",
+      "body",
+      0.25
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_6.mp3"
+   },
+   {
+    "vo": "آپ کی ایڈ کا ہُک کیسا ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Aap ki ad ka",
+      "h",
+      0
+     ],
+     [
+      "hook kaisa hai?",
+      "i",
+      0.2
+     ],
+     [
+      "",
+      "btn",
+      0.5
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.75
+     ]
+    ],
+    "audio": "/tmp/vo_2026-12-19/scene_7.mp3"
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Video ads ka hook",
+  "cover_lines": [
+   "Ad chala,",
+   "3 second,",
+   "scroll!"
+  ],
+  "cover_italic": "Masla aksar hook ka hota hai.",
+  "cover_sub": "5 galtiyan jo video ad ki shuruaat kharab karti hain",
+  "slides": [
+   {
+    "title": "Logo se shuru",
+    "body": "Pehle second mein logo aur music. Customer abhi aap ko jaanta hi nahi, woh kyun ruke?",
+    "fix": "Fix: logo aakhir mein, masla pehle."
+   },
+   {
+    "title": "Lamba intro",
+    "body": "\"Dosto, aaj ki video mein hum aap ko...\" Baat shuru hone se pehle log ja chuke hote hain.",
+    "fix": "Fix: pehli line mein hi kaam ki baat."
+   },
+   {
+    "title": "Product chhupa hua",
+    "body": "Product video ke aakhir mein aata hai. Tab tak dekhne wala kaun bacha?",
+    "fix": "Fix: shuru mein hi product use hote dikhao."
+   },
+   {
+    "title": "Sirf awaaz pe bharosa",
+    "body": "Bohat se log video bina awaaz ke dekhte hain. Screen pe text nahi, to baat samajh nahi aati.",
+    "fix": "Fix: hook ko bara likh ke screen pe lagao."
+   },
+   {
+    "title": "Sirf ek hook",
+    "body": "Ek video, ek shuruaat, aur usi pe poora budget. Kaise pata chalega kya chalta hai?",
+    "fix": "Fix: wohi video, 3 alag shuruaat, phir test."
+   }
+  ],
+  "cta_lines": [
+   "Aap ki ad",
+   "ka hook"
+  ],
+  "cta_italic": "kaisa hai?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Seller ki 30 second ki video ad:",
+  "lines": [
+   "0-10 sec: Logo ghoom raha hai",
+   "10-20 sec: \"Hello dosto...\"",
+   "20-29 sec: Drone shot",
+   "30 sec: Product",
+   "Customer: 2 sec pe gaya"
+  ],
+  "footer": "Us dost ko tag karo jis ki ad aisi hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Video ad chalaya... aur log dekhte hi scroll kar dete hain? 😬\nMasla aksar product ka nahi, pehle 3 second ka hota hai.\n\nYe 3 hooks azmao:\n1. Logo nahi, pehle customer ka masla\n2. Product use hote hue dikhao\n3. 1 video, 3 alag shuruaat, phir test\n\nAap ki ad kis cheez se shuru hoti hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #ugcads",
+  "carousel": "Ad chala, 3 second, scroll! Ye 5 galtiyan check karo 👇\n\n🌀 Logo se shuruaat\n👋 Lamba intro\n📦 Product aakhir mein\n🔇 Screen pe text nahi\n1️⃣ Sirf ek hook\n\nSave kar lo, agli video banane se pehle kaam aayega.\nIn mein se kaunsi galti aap ki ad mein hai? Number comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #ugcads",
+  "meme": "30 second ki ad, product 30th second pe 😅\n\nAur customer? Woh 2 second pe ja chuka tha.\n\nSach batao, aap ki ad mein product kab aata hai? 👇\nUs dost ko tag karo jis ki ad logo se shuru hoti hai.\n\nAds chal rahe hain, orders nahi? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #ecommercememes"
+ }
+}
