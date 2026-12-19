@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-20",
+ "topic": "Repeat customer: order deliver hone ke baad customer ko bhool jana (tracking update, delivery ke baad message, feedback/masla hal karna, customer list, dobara order ki wajah)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "ہر آرڈر کے لیے... نیا کسٹمر ڈھونڈ رہے ہو؟",
+    "items": [
+     [
+      "Har order ke liye",
+      "h",
+      0
+     ],
+     [
+      "naya customer?",
+      "i2",
+      0.45
+     ]
+    ]
+   },
+   {
+    "vo": "جو ایک دفعہ خرید چکا ہے... اُسے تو آپ بھول ہی گئے۔",
+    "items": [
+     [
+      "Purana customer",
+      "h",
+      0
+     ],
+     [
+      "bhool gaye?",
+      "i2",
+      0.45
+     ]
+    ]
+   },
+   {
+    "vo": "ڈیلیوری کے بعد یہ تین کام کرو۔",
+    "items": [
+     [
+      "Delivery ke baad",
+      "h",
+      0
+     ],
+     [
+      "ye 3 kaam",
+      "i",
+      0.4
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر ایک۔ میسج کرو... پارسل ٹھیک ملا؟",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "\"Parcel theek mila?\"",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر دو۔ کوئی مسئلہ ہو... تو فوراً حل کرو۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Masla ho to foran hal",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر تین۔ دوبارہ آنے کی... کوئی وجہ دو۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Wapas aane ki wajah do",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "آپ کا سٹور کہاں کمزور ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Aap ka store",
+      "h",
+      0
+     ],
+     [
+      "kahan kamzor hai?",
+      "i2",
+      0.2
+     ],
+     [
+      "",
+      "btn",
+      0.5
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.75
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Repeat customers",
+  "cover_lines": [
+   "Order aaya,",
+   "customer",
+   "bhool gaye?"
+  ],
+  "cover_italic": "Purana customer bhi sales hai.",
+  "cover_sub": "5 galtiyan jin ki wajah se customer dobara nahi aata",
+  "slides": [
+   {
+    "title": "Order ke baad khamoshi",
+    "body": "Order confirm hua, phir koi khabar nahi. Customer khud poochta hai: \"Bhai, parcel kahan hai?\"",
+    "fix": "Fix: parcel nikalte hi tracking bhej do."
+   },
+   {
+    "title": "Delivery ke baad ghayab",
+    "body": "Paise mil gaye, kahani khatam. Customer ko kabhi poocha hi nahi ke cheez kaisi lagi.",
+    "fix": "Fix: ek message, \"Parcel theek mila?\""
+   },
+   {
+    "title": "Shikayat pe seen",
+    "body": "Size ya quality ka masla aaya aur reply band. Woh customer wapas nahi aata, doosron ko bhi batata hai.",
+    "fix": "Fix: masla jaldi hal karo, exchange clear rakho."
+   },
+   {
+    "title": "Customer ka record nahi",
+    "body": "Kis ne kya liya, kab liya? Sab purani chats mein gum hai.",
+    "fix": "Fix: simple sheet banao: naam, product, date."
+   },
+   {
+    "title": "Wapas aane ki wajah nahi",
+    "body": "Naya stock aaya, par purane customer ko pata hi nahi chala.",
+    "fix": "Fix: jo razi hon, unhein naye stock ka pehle batao. Roz spam nahi."
+   }
+  ],
+  "cta_lines": [
+   "Customer",
+   "dobara kyun"
+  ],
+  "cta_italic": "nahi aata?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Seller, order se pehle aur baad:",
+  "lines": [
+   "Order se pehle: \"Ji ji, abhi batata hoon!\"",
+   "Order ke din: \"Shukriya!\"",
+   "1 hafte baad: Seen",
+   "1 mahine baad: \"Naye customer kahan se laun?\""
+  ],
+  "footer": "Us seller ko tag karo jo seen pe chorta hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Har order ke liye naya customer dhoond rahe ho? 🤔\nJo ek dafa khareed chuka hai, usay bhool mat jao.\n\nDelivery ke baad ye 3 kaam karo:\n1. Poocho: \"Parcel theek mila?\"\n2. Masla ho to foran hal karo\n3. Wapas aane ki wajah do\n\nAap delivery ke baad message karte ho? Haan ya nahi, comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "carousel": "Order aaya, customer bhool gaye? Ye 5 galtiyan check karo 👇\n\n🤐 Order ke baad khamoshi\n👻 Delivery ke baad ghayab\n👀 Shikayat pe seen\n📒 Customer ka record nahi\n🔁 Wapas aane ki koi wajah nahi\n\nSave kar lo, agla parcel bhejne se pehle kaam aayega.\nAap delivery ke baad customer ko message karte ho? Haan ya nahi, comment karo 👇\n\nFree store + ads audit ke liye DM karo \"AUDIT\" 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "meme": "Order se pehle \"ji ji\", order ke baad seen 😅\n\nPhir kehte hain: naye customer kahan se laun?\n\nSach batao, purane customer ko aakhri message kab kiya tha? 👇\nUs seller ko tag karo jo order ke baad ghayab ho jata hai.\n\nOrders barhane hain? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #ecommercememes"
+ }
+}
