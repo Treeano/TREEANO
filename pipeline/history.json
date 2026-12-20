@@ -82,5 +82,12 @@
         "reel_hook": "Har order ke liye naya customer? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
         "carousel_title": "Order aaya, customer bhool gaye?",
         "meme_title": "Seller, order se pehle aur baad (\"Naye customer kahan se laun?\")"
+    },
+    {
+        "date": "2026-12-21",
+        "topic": "Beginner Q&A: kaunsa product bechein? (trend copy na karo, margin ka hisaab, masla hal kare, courier-friendly, chhote stock se test)",
+        "reel_hook": "Kaunsa product bechoon? (reel NOT posted: ElevenLabs connector is session mein nahi tha)",
+        "carousel_title": "Kaunsa product bechein?",
+        "meme_title": "Naya seller, product dhoondte hue (\"Chalo, phone cover hi sahi\")"
     }
 ]
