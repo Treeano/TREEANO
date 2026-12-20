@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-21",
+ "topic": "Beginner Q&A: kaunsa product bechein? (trend copy na karo, margin ka hisaab, masla hal kare, courier-friendly, chhote stock se test)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "کون سا پروڈکٹ بیچوں؟ سب سے پہلا سوال... یہی ہوتا ہے۔",
+    "items": [
+     [
+      "Kaunsa product",
+      "h",
+      0
+     ],
+     [
+      "bechoon?",
+      "i2",
+      0.3
+     ]
+    ]
+   },
+   {
+    "vo": "جو سب بیچ رہے ہیں... وہی کاپی نہ کرو۔",
+    "items": [
+     [
+      "Sab wala product",
+      "h",
+      0
+     ],
+     [
+      "copy na karo",
+      "i2",
+      0.5
+     ]
+    ]
+   },
+   {
+    "vo": "پہلے یہ تین چیزیں دیکھو۔",
+    "items": [
+     [
+      "Pehle ye 3",
+      "h",
+      0
+     ],
+     [
+      "cheezein dekho",
+      "i",
+      0.4
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر ایک۔ کیا یہ کوئی مسئلہ حل کرتا ہے؟",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Koi masla hal karta hai?",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر دو۔ سارے خرچے نکال کر... کچھ بچتا ہے؟",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Kharche nikaal ke kuch bachta hai?",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر تین۔ کوریئر میں ٹوٹے گا تو نہیں؟",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Courier mein tootega to nahi?",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "سٹور بنا لیا ہے؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Store bana",
+      "h",
+      0
+     ],
+     [
+      "liya hai?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Beginner Q&A",
+  "cover_lines": [
+   "Kaunsa",
+   "product",
+   "bechein?"
+  ],
+  "cover_italic": "Stock lene se pehle ye parho.",
+  "cover_sub": "5 sawal jo product chunne se pehle khud se poocho",
+  "slides": [
+   {
+    "title": "Koi masla hal karta hai?",
+    "body": "\"Acha lagta hai\" kaafi nahi. Customer ko samajh aaye ke ye cheez us ke kis kaam ki hai.",
+    "fix": "Check: faida ek line mein likh sakte ho?"
+   },
+   {
+    "title": "Paise bachte hain?",
+    "body": "Sale price minus product, packaging, courier, ads aur returns. Phir dekho haath mein kya aaya.",
+    "fix": "Check: hisaab pehle, order baad mein."
+   },
+   {
+    "title": "Sab yehi bech rahe hain?",
+    "body": "Wohi product, wohi photo, wohi caption. Phir muqabla sirf sab se kam price ka reh jata hai.",
+    "fix": "Check: bundle ya quality mein farq lao."
+   },
+   {
+    "title": "Courier jhel lega?",
+    "body": "Nazuk, bhaari ya size wali cheez mein toot phoot aur exchange ka kharcha zyada ho sakta hai.",
+    "fix": "Check: khud ko ek test parcel bhej ke dekho."
+   },
+   {
+    "title": "Test kiye baghair stock?",
+    "body": "Pehle din hi bara stock utha liya. Na bika to saara paisa wahin phans gaya.",
+    "fix": "Check: thora stock, chhota test, phir barhao."
+   }
+  ],
+  "cta_lines": [
+   "Product hai,",
+   "par orders"
+  ],
+  "cta_italic": "nahi aa rahe?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naya seller, product dhoondte hue:",
+  "lines": [
+   "Hafta 1: \"Kuch unique!\"",
+   "Hafta 2: 47 videos dekh li",
+   "Hafta 3: 12 doston se poocha",
+   "Hafta 4: \"Chalo, phone cover hi sahi\""
+  ],
+  "footer": "Us dost ko tag karo jo abhi tak product dhoond raha hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Kaunsa product bechoon? 🤔 Pehle ye 3 cheezein dekho.\n\n1. Koi masla hal karta hai?\n2. Saare kharche nikaal ke kuch bachta hai?\n3. Courier mein tootega to nahi?\n\nAap kya bechte ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "carousel": "Kaunsa product bechein? Stock lene se pehle ye 5 sawal poocho 👇\n\n🧩 Koi masla hal karta hai?\n💰 Kharche nikaal ke paise bachte hain?\n👥 Sab yehi to nahi bech rahe?\n📦 Courier jhel lega?\n🧪 Pehle chhota test kiya?\n\nSave kar lo, agla product chunne se pehle kaam aayega.\nAap kya bechte ho, ya kya bechna chahte ho? Comment karo 👇\n\nStore hai par orders nahi? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #smallbusinesspakistan",
+  "meme": "Plan: unique product. Result: phone cover 😅\n\n47 videos, 12 mashware, aur stock abhi tak zero.\n\nSach batao, aap ne pehla product kaise chuna tha? 👇\nUs dost ko tag karo jo abhi tak \"research\" kar raha hai.\n\nStore hai par orders nahi? DM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #onlinebusinesspakistan #shopifypakistan #ecommercememes"
+ }
+}
