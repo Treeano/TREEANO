@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-22",
+ "topic": "ROAS acha, bachat zero: ROAS aur profit mein farq (product cost, courier + packaging, COD returns, delivered orders pe hisaab, break-even ROAS)",
+ "reel": {
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "vo": "ایڈز پہ سیل تو آ رہی ہے... پھر جیب خالی کیوں ہے؟",
+    "items": [
+     [
+      "Sale aa rahi hai...",
+      "h",
+      0
+     ],
+     [
+      "phir jeb khaali?",
+      "i2",
+      0.5
+     ]
+    ]
+   },
+   {
+    "vo": "کیونکہ ROAS... منافع نہیں ہوتا۔",
+    "items": [
+     [
+      "ROAS",
+      "big",
+      0.1
+     ],
+     [
+      "profit nahi hota",
+      "i2",
+      0.5
+     ]
+    ]
+   },
+   {
+    "vo": "یہ تین خرچے نکالو... پھر دیکھو۔",
+    "items": [
+     [
+      "Ye 3 kharche",
+      "h",
+      0
+     ],
+     [
+      "nikaal ke dekho",
+      "i2",
+      0.45
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر ایک۔ پروڈکٹ کی اپنی قیمت۔",
+    "items": [
+     [
+      "1",
+      "num",
+      0
+     ],
+     [
+      "Product ki cost",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر دو۔ کوریئر اور پیکنگ۔",
+    "items": [
+     [
+      "2",
+      "num",
+      0
+     ],
+     [
+      "Courier + packing",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "نمبر تین۔ جو پارسل واپس آ گئے۔",
+    "items": [
+     [
+      "3",
+      "num",
+      0
+     ],
+     [
+      "Wapas aaye parcels",
+      "body",
+      0.25
+     ]
+    ]
+   },
+   {
+    "vo": "حساب سمجھ نہیں آ رہا؟ ڈی ایم کرو، آڈٹ... ہم فری میں چیک کر دیں گے۔",
+    "items": [
+     [
+      "Hisaab samajh",
+      "h",
+      0
+     ],
+     [
+      "nahi aa raha?",
+      "i",
+      0.15
+     ],
+     [
+      "",
+      "btn",
+      0.4
+     ],
+     [
+      "Free store + ads audit",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Meta Ads Tips",
+  "cover_lines": [
+   "ROAS acha,",
+   "bachat",
+   "zero?"
+  ],
+  "cover_italic": "ROAS aur profit ek cheez nahi.",
+  "cover_sub": "5 cheezein jo Ads Manager nahi batata",
+  "slides": [
+   {
+    "title": "ROAS sirf sale dikhata hai",
+    "body": "Misaal: Rs 1,000 ka ad, Rs 3,000 ki sale. ROAS 3. Lekin ye 3,000 aap ki bachat nahi hai.",
+    "fix": "Fix: sale nahi, bachat likhna shuru karo."
+   },
+   {
+    "title": "Product ki cost",
+    "body": "Usi Rs 3,000 mein se product ke paise bhi nikalne hain. Aksar sab se bara hissa yehi hota hai.",
+    "fix": "Fix: har product ki asli cost likh ke rakho."
+   },
+   {
+    "title": "Courier aur packing",
+    "body": "Delivery charges, box, flyer, tape. Har order pe thora thora, mahine mein bohat.",
+    "fix": "Fix: per order kharcha nikaal ke price mein rakho."
+   },
+   {
+    "title": "Wapas aaye parcels",
+    "body": "COD order place hua to Ads Manager ne sale gin li. Parcel wapas aaya to paise aaye hi nahi.",
+    "fix": "Fix: ROAS delivered orders pe nikaalo."
+   },
+   {
+    "title": "Apna break-even jaano",
+    "body": "Sale price ko us raqam se divide karo jo ad se pehle bachti hai. Misaal: 3,000/1,200 = 2.5.",
+    "fix": "Fix: is number se neeche ROAS = nuqsan."
+   }
+  ],
+  "cta_lines": [
+   "Sale aa rahi,",
+   "par bachat"
+  ],
+  "cta_italic": "nazar nahi aati?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Mahine ke end pe hisaab:",
+  "lines": [
+   "Ads Manager: \"ROAS 4!\"",
+   "Seller: \"Ameer ho gaye!\"",
+   "Supplier: \"Payment?\"",
+   "Courier: \"Return charges?\"",
+   "Jeb: \"Kaunsa ROAS?\""
+  ],
+  "footer": "Us seller ko tag karo jo sirf ROAS ka screenshot lagata hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Sale aa rahi hai, phir jeb khaali kyun? 🤔 Kyunki ROAS profit nahi hota.\n\nYe 3 kharche nikaal ke dekho:\n1. Product ki cost\n2. Courier + packing\n3. Wapas aaye parcels\n\nAap ROAS dekhte ho ya bachat? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #onlinebusinesspakistan",
+  "carousel": "ROAS acha hai, phir bhi bachat zero? Ye 5 cheezein check karo 👇\n\n📊 ROAS sirf sale dikhata hai\n🏷️ Product ki cost\n📦 Courier + packing\n↩️ Wapas aaye COD parcels\n🧮 Apna break-even ROAS\n\nBreak-even ROAS = sale price ÷ wo raqam jo ad se pehle bachti hai.\n(Numbers sirf misaal hain, apne numbers daal ke dekho.)\n\nSave kar lo, agla budget barhane se pehle kaam aayega.\nAap ko apna break-even ROAS pata hai? Haan ya nahi, comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #onlinebusinesspakistan",
+  "meme": "Ads Manager: ROAS 4! Jeb: kaunsa ROAS? 😅\n\nScreenshot acha lagta hai, lekin supplier aur courier screenshot nahi lete.\n\nSach batao, mahine ke end pe hisaab karte ho? 👇\nUs seller ko tag karo jo sirf ROAS dekhta hai.\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #metaadspakistan #shopifypakistan #ecommercememes"
+ }
+}
