@@ -1,100 +1,107 @@
 [
-    {
-        "date": "2026-12-07",
-        "topic": "Ads pe paisa, sales zero: store ki galtiyan (load speed, mobile checkout, creative testing)",
-        "reel_hook": "Rs 50,000 ads pe lagaye... aur sirf 2 orders?",
-        "carousel_title": "Ads chal rahe hain, sales zero?",
-        "meme_title": "Pakistani customer ki journey (price? comment)"
-    },
-    {
-        "date": "2026-12-08",
-        "topic": "COD returns: parcel gaya, wapas aa gaya (order confirmation, address + landmark, asli photos, delivery time, advance on big orders)",
-        "reel_hook": "Order aaya, parcel gaya... aur wapas aa gaya?",
-        "carousel_title": "Parcel gaya, wapas aa gaya?",
-        "meme_title": "Har COD seller ki kahani (\"Maine kab order kiya?\")"
-    },
-    {
-        "date": "2026-12-09",
-        "topic": "AI UGC video ads: model/shoot ke baghair har hafte naye creatives (hooks test, versions, local andaaz, honest product)",
-        "reel_hook": "Har hafte naye ads chahiye... par shoot ka budget nahi?",
-        "carousel_title": "Na model, na shoot, phir bhi ad?",
-        "meme_title": "Naya ad banwane ki koshish (photographer/model/editor vs purana ad)"
-    },
-    {
-        "date": "2026-12-10",
-        "topic": "Boost button vs Ads Manager: likes aate hain, orders nahi (Sales objective, pixel + CAPI, creative testing, sabar)",
-        "reel_hook": "Boost dabaya... likes aaye, orders nahi?",
-        "carousel_title": "Boost se likes aaye, orders nahi?",
-        "meme_title": "Boost ke baad client (\"500 likes aa gaye!\" / likes ka COD nahi aata)"
-    },
-    {
-        "date": "2026-12-11",
-        "topic": "Ecommerce myths vs facts: followers = sales, sab se sasta jeetega, website ki zaroorat nahi, ek viral ad kaafi hai",
-        "reel_hook": "10K followers... phir bhi sales nahi?",
-        "carousel_title": "Ecommerce myths vs facts",
-        "meme_title": "Naya seller, pehla din (\"10K followers ho jayein, phir sales khud aayengi\")"
-    },
-    {
-        "date": "2026-12-12",
-        "topic": "Beginner Q&A: online business shuru karne ke liye budget kitna chahiye? (4 hisse: test stock, store + packaging, ads + creatives testing, backup for returns/courier)",
-        "reel_hook": "Online business... budget kitna chahiye?",
-        "carousel_title": "Budget kitna chahiye? Pehle ye 4 hisse samjho",
-        "meme_title": "Naye seller ka budget plan (\"Plan: 1 mahine mein crorepati\")"
-    },
-    {
-        "date": "2026-12-13",
-        "topic": "Product page ki galtiyan: log product dekhte hain par order nahi karte (asli photos/video, price + delivery + COD clear, size/details, return/exchange policy, asli reviews)",
-        "reel_hook": "Log product dekhte hain... aur bina order kiye chale jaate hain?",
-        "carousel_title": "Product dekha, order nahi? Masla product page ka hai",
-        "meme_title": "Product page, customer ki nazar se (\"Customer: Baad mein\")"
-    },
-    {
-        "date": "2026-12-14",
-        "topic": "Roz ad edit karna: Meta ka learning phase baar baar reset (budget ek dum double, targeting/creative roz badalna, 2 din mein faisla, bohat saare ad sets, likes pe judge karna)",
-        "reel_hook": "Roz ad edit karte ho? Isi liye result nahi aa raha",
-        "carousel_title": "Roz ad edit karte ho? Isi liye results nahi aate",
-        "meme_title": "Naye seller ka ad wala din (\"Meta ads kaam hi nahi karte\")"
-    },
-    {
-        "date": "2026-12-15",
-        "topic": "DM/inbox pe late reply: customer kahin aur se khareed leta hai (jaldi reply, price + delivery + COD ek message mein, quick replies, asli photos ready, polite follow-up)",
-        "reel_hook": "Customer ne DM kiya... aap ne reply 5 ghante baad kiya?",
-        "carousel_title": "DM ka reply late, order gaya? Inbox bhi sales hai",
-        "meme_title": "Customer ka DM vs seller ka reply (\"Kahin aur se le liya\")"
-    },
-    {
-        "date": "2026-12-18",
-        "topic": "Har waqt discount/sale: 50% OFF ke baad bhi order nahi (bundle, free delivery threshold, asli deadline, value dikhana, margin pehle calculate karna)",
-        "reel_hook": "50% OFF laga diya... phir bhi order nahi? (reel NOT posted: ElevenLabs credits khatam)",
-        "carousel_title": "50% OFF, phir bhi order nahi?",
-        "meme_title": "Online store ki \"last day\" sale (\"Agle hafte...\")"
-    },
-    {
-        "date": "2026-12-19",
-        "topic": "Video ad ka hook: pehle 3 second mein log scroll kar dete hain (logo intro, masla pehle, product in use, screen text without sound, ek video ke 3 hooks)",
-        "reel_hook": "Ad chala... aur log scroll? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
-        "carousel_title": "Ad chala, 3 second, scroll!",
-        "meme_title": "Seller ki 30 second ki video ad (\"Customer: 2 sec pe gaya\")"
-    },
-    {
-        "date": "2026-12-20",
-        "topic": "Repeat customer: order deliver hone ke baad customer ko bhool jana (tracking update, delivery ke baad message, feedback/masla hal karna, customer list, dobara order ki wajah)",
-        "reel_hook": "Har order ke liye naya customer? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
-        "carousel_title": "Order aaya, customer bhool gaye?",
-        "meme_title": "Seller, order se pehle aur baad (\"Naye customer kahan se laun?\")"
-    },
-    {
-        "date": "2026-12-21",
-        "topic": "Beginner Q&A: kaunsa product bechein? (trend copy na karo, margin ka hisaab, masla hal kare, courier-friendly, chhote stock se test)",
-        "reel_hook": "Kaunsa product bechoon? (reel NOT posted: ElevenLabs connector is session mein nahi tha)",
-        "carousel_title": "Kaunsa product bechein?",
-        "meme_title": "Naya seller, product dhoondte hue (\"Chalo, phone cover hi sahi\")"
-    },
-    {
-        "date": "2026-12-22",
-        "topic": "ROAS acha, bachat zero: ROAS aur profit mein farq (product cost, courier + packaging, COD returns, delivered orders pe hisaab, break-even ROAS)",
-        "reel_hook": "Sale aa rahi hai... phir jeb khaali? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
-        "carousel_title": "ROAS acha, bachat zero?",
-        "meme_title": "Mahine ke end pe hisaab (\"Jeb: Kaunsa ROAS?\")"
-    }
+ {
+  "date": "2026-12-07",
+  "topic": "Ads pe paisa, sales zero: store ki galtiyan (load speed, mobile checkout, creative testing)",
+  "reel_hook": "Rs 50,000 ads pe lagaye... aur sirf 2 orders?",
+  "carousel_title": "Ads chal rahe hain, sales zero?",
+  "meme_title": "Pakistani customer ki journey (price? comment)"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "COD returns: parcel gaya, wapas aa gaya (order confirmation, address + landmark, asli photos, delivery time, advance on big orders)",
+  "reel_hook": "Order aaya, parcel gaya... aur wapas aa gaya?",
+  "carousel_title": "Parcel gaya, wapas aa gaya?",
+  "meme_title": "Har COD seller ki kahani (\"Maine kab order kiya?\")"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "AI UGC video ads: model/shoot ke baghair har hafte naye creatives (hooks test, versions, local andaaz, honest product)",
+  "reel_hook": "Har hafte naye ads chahiye... par shoot ka budget nahi?",
+  "carousel_title": "Na model, na shoot, phir bhi ad?",
+  "meme_title": "Naya ad banwane ki koshish (photographer/model/editor vs purana ad)"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Boost button vs Ads Manager: likes aate hain, orders nahi (Sales objective, pixel + CAPI, creative testing, sabar)",
+  "reel_hook": "Boost dabaya... likes aaye, orders nahi?",
+  "carousel_title": "Boost se likes aaye, orders nahi?",
+  "meme_title": "Boost ke baad client (\"500 likes aa gaye!\" / likes ka COD nahi aata)"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "Ecommerce myths vs facts: followers = sales, sab se sasta jeetega, website ki zaroorat nahi, ek viral ad kaafi hai",
+  "reel_hook": "10K followers... phir bhi sales nahi?",
+  "carousel_title": "Ecommerce myths vs facts",
+  "meme_title": "Naya seller, pehla din (\"10K followers ho jayein, phir sales khud aayengi\")"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Beginner Q&A: online business shuru karne ke liye budget kitna chahiye? (4 hisse: test stock, store + packaging, ads + creatives testing, backup for returns/courier)",
+  "reel_hook": "Online business... budget kitna chahiye?",
+  "carousel_title": "Budget kitna chahiye? Pehle ye 4 hisse samjho",
+  "meme_title": "Naye seller ka budget plan (\"Plan: 1 mahine mein crorepati\")"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Product page ki galtiyan: log product dekhte hain par order nahi karte (asli photos/video, price + delivery + COD clear, size/details, return/exchange policy, asli reviews)",
+  "reel_hook": "Log product dekhte hain... aur bina order kiye chale jaate hain?",
+  "carousel_title": "Product dekha, order nahi? Masla product page ka hai",
+  "meme_title": "Product page, customer ki nazar se (\"Customer: Baad mein\")"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Roz ad edit karna: Meta ka learning phase baar baar reset (budget ek dum double, targeting/creative roz badalna, 2 din mein faisla, bohat saare ad sets, likes pe judge karna)",
+  "reel_hook": "Roz ad edit karte ho? Isi liye result nahi aa raha",
+  "carousel_title": "Roz ad edit karte ho? Isi liye results nahi aate",
+  "meme_title": "Naye seller ka ad wala din (\"Meta ads kaam hi nahi karte\")"
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "DM/inbox pe late reply: customer kahin aur se khareed leta hai (jaldi reply, price + delivery + COD ek message mein, quick replies, asli photos ready, polite follow-up)",
+  "reel_hook": "Customer ne DM kiya... aap ne reply 5 ghante baad kiya?",
+  "carousel_title": "DM ka reply late, order gaya? Inbox bhi sales hai",
+  "meme_title": "Customer ka DM vs seller ka reply (\"Kahin aur se le liya\")"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Har waqt discount/sale: 50% OFF ke baad bhi order nahi (bundle, free delivery threshold, asli deadline, value dikhana, margin pehle calculate karna)",
+  "reel_hook": "50% OFF laga diya... phir bhi order nahi? (reel NOT posted: ElevenLabs credits khatam)",
+  "carousel_title": "50% OFF, phir bhi order nahi?",
+  "meme_title": "Online store ki \"last day\" sale (\"Agle hafte...\")"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Video ad ka hook: pehle 3 second mein log scroll kar dete hain (logo intro, masla pehle, product in use, screen text without sound, ek video ke 3 hooks)",
+  "reel_hook": "Ad chala... aur log scroll? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
+  "carousel_title": "Ad chala, 3 second, scroll!",
+  "meme_title": "Seller ki 30 second ki video ad (\"Customer: 2 sec pe gaya\")"
+ },
+ {
+  "date": "2026-12-20",
+  "topic": "Repeat customer: order deliver hone ke baad customer ko bhool jana (tracking update, delivery ke baad message, feedback/masla hal karna, customer list, dobara order ki wajah)",
+  "reel_hook": "Har order ke liye naya customer? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
+  "carousel_title": "Order aaya, customer bhool gaye?",
+  "meme_title": "Seller, order se pehle aur baad (\"Naye customer kahan se laun?\")"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Beginner Q&A: kaunsa product bechein? (trend copy na karo, margin ka hisaab, masla hal kare, courier-friendly, chhote stock se test)",
+  "reel_hook": "Kaunsa product bechoon? (reel NOT posted: ElevenLabs connector is session mein nahi tha)",
+  "carousel_title": "Kaunsa product bechein?",
+  "meme_title": "Naya seller, product dhoondte hue (\"Chalo, phone cover hi sahi\")"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "ROAS acha, bachat zero: ROAS aur profit mein farq (product cost, courier + packaging, COD returns, delivered orders pe hisaab, break-even ROAS)",
+  "reel_hook": "Sale aa rahi hai... phir jeb khaali? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
+  "carousel_title": "ROAS acha, bachat zero?",
+  "meme_title": "Mahine ke end pe hisaab (\"Jeb: Kaunsa ROAS?\")"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Creative fatigue: jo ad pehle chalta tha, ab results nahi deta (frequency barhna, CTR girna, cost per order barhna, naye hooks/angles, winner ke naye versions, AI UGC se har hafte naye creatives)",
+  "reel_hook": "Ad pehle chalta tha, ab nahi? (reel NOT posted: ElevenLabs credits khatam, reset 12 Jan 2027)",
+  "carousel_title": "Ad pehle chalta tha, ab nahi?",
+  "meme_title": "Seller ka \"winning\" ad, week 1 se week 4 (\"Customer: 15 dafa dekh liya\")"
+ }
 ]
