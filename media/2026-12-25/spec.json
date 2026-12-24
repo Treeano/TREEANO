@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-25",
+ "topic": "AI UGC ads ki 4 galtiyan jo unhe 'fake' dikhati hain (kitabi angrezi script, product der se aana, jhoote claims, sirf ek version)",
+ "reel": null,
+ "reel_note": "Reel skipped: ElevenLabs credits khatam (1 character left), reset 12 Jan 2027.",
+ "carousel": {
+  "kicker": "AI UGC Ads",
+  "cover_lines": [
+   "AI ad",
+   "fake kyun",
+   "lagta hai?"
+  ],
+  "cover_italic": "Masla AI ka nahi, tareeqe ka hai.",
+  "cover_sub": "4 galtiyan jo ad ko robot bana deti hain",
+  "slides": [
+   {
+    "title": "Kitabi angrezi script",
+    "body": "Customer Urdu mein sochta hai. Ratti hui angrezi wali ad foran \"ad\" lagti hai.",
+    "fix": "Fix: Roman Urdu, roz-marra ki zubaan."
+   },
+   {
+    "title": "Product der se",
+    "body": "Pehle lamba intro, phir product? Log pehle 3 second mein faisla kar lete hain.",
+    "fix": "Fix: pehle frame mein product + masla."
+   },
+   {
+    "title": "Jhoote claims",
+    "body": "\"100% guaranteed result\" jaisi baatein bharosa torti hain, aur ad reject bhi ho sakta hai.",
+    "fix": "Fix: wohi bolo jo product karta hai."
+   },
+   {
+    "title": "Sirf ek version",
+    "body": "Ek AI video bana ke chhor di? AI ka asal faida hi jaldi naye versions hain.",
+    "fix": "Fix: ek script ke 3-4 hooks test karo."
+   }
+  ],
+  "cta_lines": [
+   "Aap ke ads",
+   "asli lagte"
+  ],
+  "cta_italic": "hain ya nahi?",
+  "cta_body": "Free mein dekh lete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "AI ad banwane ka pehla din:",
+  "lines": [
+   "Seller: \"Asli lagni chahiye\"",
+   "AI: \"Dear valued customer...\"",
+   "Seller: \"Thora desi karo\"",
+   "AI: \"Salam, valued customer\"",
+   "Customer: \"Robot hai kya?\""
+  ],
+  "footer": "Tag karo us dost ko jo sab AI se karwata hai",
+  "numbered": false
+ },
+ "captions": {
+  "carousel": "AI se ad banayi... aur customer ne kaha \"ye to fake lag rahi hai\"? 🤖 Masla AI ka nahi, tareeqe ka hai.\n\n❌ Kitabi angrezi script\n❌ Product der se screen pe aata hai\n❌ Jhoote, bade claims\n❌ Sirf ek version bana ke chhor dena\n\nSwipe karo aur har galti ka fix dekho 👉\nSave kar lo, agli AI ad banane se pehle kaam aayega.\nAap ne kabhi AI ad try ki? Kaisi lagi? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #aiugc #ecommercepakistan #metaadspakistan #onlinebusinesspakistan",
+  "meme": "AI se ad banwao to pehle din kuch aisa hota hai 😅\n\nSeller: asli lagni chahiye\nAI: \"Dear valued customer...\"\nCustomer: robot hai kya?\n\nAI ad tab chalti hai jab wo aap ke customer ki zubaan bolti hai.\nAap ki AI ad ne sab se ajeeb line kaunsi boli? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #aiugc #ecommercememes #ecommercepakistan #onlinebusinesspakistan"
+ }
+}
