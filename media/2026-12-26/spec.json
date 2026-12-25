@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-26",
+ "topic": "Checkout pe customer chhor jata hai: cart mein daala, order nahi kiya (delivery charges akhir mein, lamba form/account, COD nazar nahi aata, delivery time nahi likha, abandoned checkout follow-up nahi)",
+ "reel": null,
+ "reel_note": "Reel skipped: ElevenLabs credits khatam (1 character left), reset 12 Jan 2027.",
+ "carousel": {
+  "kicker": "Shopify Checkout",
+  "cover_lines": [
+   "Cart mein",
+   "daala, phir",
+   "gayab?"
+  ],
+  "cover_italic": "Masla checkout ka hai.",
+  "cover_sub": "5 cheezein jo order rok deti hain",
+  "slides": [
+   {
+    "title": "Delivery charges akhir mein",
+    "body": "Product Rs 1,500, aur checkout pe achanak delivery charges? Customer wahin ruk jata hai.",
+    "fix": "Fix: delivery charges product page pe hi likho."
+   },
+   {
+    "title": "Lamba form",
+    "body": "10 fields, email zaroori, pehle account banao... Phone pe itna koi nahi bharta.",
+    "fix": "Fix: sirf naam, phone, address, sheher."
+   },
+   {
+    "title": "COD nazar nahi aata",
+    "body": "Customer pehle dekhta hai: COD hai ya nahi? Na dikhe to bharosa nahi.",
+    "fix": "Fix: COD product page aur checkout dono pe."
+   },
+   {
+    "title": "Delivery time gayab",
+    "body": "\"Kab tak aayega?\" ka jawab na mile to customer \"baad mein\" keh deta hai.",
+    "fix": "Fix: saaf likho, jaise 3-5 working days."
+   },
+   {
+    "title": "Koi follow-up nahi",
+    "body": "Customer ne number daala aur chala gaya? Wo ab bhi interested hai.",
+    "fix": "Fix: polite WhatsApp/SMS reminder bhejo."
+   }
+  ],
+  "cta_lines": [
+   "Aap ka checkout",
+   "kitne orders"
+  ],
+  "cta_italic": "kha raha hai?",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Customer ka checkout wala safar:",
+  "lines": [
+   "Product pasand aaya",
+   "\"Add to cart\" dabaya",
+   "Checkout: delivery Rs 350",
+   "\"Pehle account banayein\"",
+   "Customer: tab band."
+  ],
+  "footer": "Tag karo us store owner ko jis ke cart adhoore reh jaate hain",
+  "numbered": true
+ },
+ "captions": {
+  "reel": "",
+  "carousel": "Customer ne product cart mein daala... aur order kiye baghair gayab? 🛒 Aksar masla ads ka nahi, checkout ka hota hai.\n\n❌ Delivery charges akhir mein surprise\n❌ Lamba form, zabardasti account\n❌ COD kahin nazar nahi aata\n❌ Delivery time likha hi nahi\n❌ Adhoore checkout pe koi follow-up nahi\n\nSwipe karo aur har galti ka fix dekho 👉\nSave kar lo, apna checkout aaj hi check karna.\nAap ke store pe sab se zyada log kahan ruk jaate hain? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #shopifypakistan #ecommercepakistan #onlinebusinesspakistan #codpakistan",
+  "meme": "Har store owner ne ye safar dekha hai 😅\n\nProduct pasand ✅\nAdd to cart ✅\nDelivery charges + account banao... tab band ❌\n\nCustomer ko order se pehle koi surprise mat do.\nAap ke store pe customer kis step pe bhaagta hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
