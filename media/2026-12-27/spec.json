@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-27",
+ "topic": "Beginner Q&A: Meta ad kab band karein? (1 din mein faisla nahi, pehle max cost per order tay karo, 2-3 guna kharch pe bhi order nahi to band, likes nahi orders dekho, clicks hain par order nahi to store check karo)",
+ "reel": null,
+ "reel_note": "Reel skipped: ElevenLabs credits khatam (1 character left), reset 12 Jan 2027.",
+ "carousel": {
+  "kicker": "Beginner Q&A: Meta Ads",
+  "cover_lines": ["Ad kab", "band", "karein?"],
+  "cover_italic": "1 din mein faisla mat karo.",
+  "cover_sub": "5 cheezein jo pehle dekhni hain",
+  "slides": [
+   {"title": "1 din mein faisla", "body": "Ad kal lagaya, aaj order nahi aaya, to band? Meta ko seekhne ke liye thora waqt aur data chahiye.", "fix": "Fix: kam az kam 3-4 din chalne do."},
+   {"title": "Pehle target tay karo", "body": "Profit ka hisaab laga kar likho: ek order pe zyada se zyada kitna kharch kar sakte ho?", "fix": "Fix: yahi aap ka max cost per order hai."},
+   {"title": "Kharch ka rule", "body": "Max cost per order se 2-3 guna kharch ho gaya aur ek bhi order nahi? Ab signal saaf hai.", "fix": "Fix: tab band karo, us se pehle nahi."},
+   {"title": "Likes mat gino", "body": "Likes aur views ache, orders zero? Faisla orders aur cost per order dekh kar karo.", "fix": "Fix: Ads Manager mein \"Cost per result\" dekho."},
+   {"title": "Clicks hain, order nahi?", "body": "Log store tak aa rahe hain par khareed nahi rahe? Shayad masla ad ka nahi, product page ya price ka hai.", "fix": "Fix: pehle store check karo, phir ad badlo."}
+  ],
+  "cta_lines": ["Ad chal raha hai", "par samajh nahi"],
+  "cta_italic": "aa raha?",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naye seller ka pehla ad:",
+  "lines": [
+   "9 baje ad lagaya",
+   "10 baje: \"order kahan hai?\"",
+   "11 baje: ad band",
+   "12 baje: naya ad",
+   "Meta: bhai, saans to lene do."
+  ],
+  "footer": "Tag karo us dost ko jo har ghante Ads Manager kholta hai",
+  "numbered": true
+ },
+ "captions": {
+  "reel": "",
+  "carousel": "Ad kal lagaya, aaj order nahi aaya... to band kar dein? 🤔 Ruko! Beginner yahin sab se zyada paisa zaya karte hain.\n\n✅ 1 din mein faisla mat karo\n✅ Pehle apna max cost per order tay karo\n✅ Us se 2-3 guna kharch, phir bhi order nahi? Tab band\n✅ Likes nahi, orders aur cost per order dekho\n✅ Clicks hain par order nahi? Pehle store check karo\n\nSwipe karo aur poora tareeqa dekho 👉\nSave kar lo, agla ad band karne se pehle kaam aayega.\nAap ad kitne din baad band karte ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #metaads #facebookads #ecommercepakistan #onlinebusinesspakistan",
+  "meme": "Har naye seller ka pehla din Ads Manager pe 😅\n\n9 baje ad lagaya ✅\n10 baje \"order kahan hai?\" 😰\n11 baje ad band ❌\n\nMeta ko seekhne ka waqt do, har ghante faisla mat karo.\nAap ne apna pehla ad kitni der baad band kiya tha? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #metaads #ecommercepakistan #onlinebusinesspakistan"
+ }
+}
