@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-28",
+ "topic": "Pakistani ecommerce reality: dispatch mein der (order aaya, parcel 3-4 din baad nikla): order ke din ya agle din dispatch, stock pehle se pack/ready, courier pickup roz, customer ko dispatch + tracking message, COD order pe der = refusal ka khatra",
+ "reel": null,
+ "reel_note": "Reel skipped: ElevenLabs credits khatam (1 character left), reset 12 Jan 2027.",
+ "carousel": {
+  "kicker": "Pakistani Ecommerce",
+  "cover_lines": ["Order aaya,", "parcel kab", "niklega?"],
+  "cover_italic": "Der se bheja, order gaya.",
+  "cover_sub": "5 galtiyan jo returns barhati hain",
+  "slides": [
+   {"title": "3-4 din baad dispatch", "body": "COD customer ka mood badal jata hai. Jitni der, utna \"nahi chahiye\" ka khatra.", "fix": "Fix: order ke din ya agle din parcel nikalo."},
+   {"title": "Stock ready nahi", "body": "Order aane ke baad saman dhoondna, mangwana, pack karna. Yahin din nikal jate hain.", "fix": "Fix: best sellers pehle se pack kar ke rakho."},
+   {"title": "Pickup ka intezar", "body": "Parcel tayyar hai par courier hafte mein 2 dafa aata hai? Customer intezar karta rehta hai.", "fix": "Fix: roz pickup set karo ya khud drop karo."},
+   {"title": "Customer ko khabar nahi", "body": "Order ke baad khamoshi. Customer sochta hai order hua bhi ya nahi.", "fix": "Fix: dispatch hote hi tracking number bhejo."},
+   {"title": "Delivery time chhupa hua", "body": "Product page pe likha hi nahi ke kitne din lagenge? Phir har din \"kahan hai?\" ka message.", "fix": "Fix: page pe saaf likho: 2-4 working days."}
+  ],
+  "cta_lines": ["Orders aate hain", "par returns"],
+  "cta_italic": "zyada hain?",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "COD order ka safar:",
+  "lines": [
+   "Din 1: \"Order confirm!\"",
+   "Din 2: Seller: \"kal bhejte hain\"",
+   "Din 4: Parcel nikla",
+   "Din 7: Rider ki call",
+   "Customer: \"Kaunsa order?\""
+  ],
+  "footer": "Tag karo us seller ko jo kehta hai \"kal pakka bhej dunga\"",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "",
+  "carousel": "Order aaya... aur parcel 4 din baad nikla? 📦 COD mein yahi der returns ki sab se bari wajah ban jati hai.\n\n✅ Order ke din ya agle din dispatch\n✅ Best sellers pehle se pack\n✅ Courier pickup roz\n✅ Dispatch hote hi tracking number\n✅ Delivery time page pe saaf\n\nSwipe karo aur poori list dekho 👉\nSave kar lo, packing table pe kaam aayegi.\nAap order ke kitne din baad parcel bhejte ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #codorders #onlinebusinesspakistan #shopifypakistan",
+  "meme": "Din 1 pe order, din 7 pe rider... aur customer bhool chuka hai 😅\n\n\"Kal bhejte hain\" COD seller ka sab se mehnga jumla hai.\nJaldi dispatch = kam returns.\n\nAap ke saath kabhi \"kaunsa order?\" hua hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #codorders #onlinebusinesspakistan"
+ }
+}
