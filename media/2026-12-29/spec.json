@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-29",
+ "topic": "Meta ads tip: retargeting, jo store pe aa ke bina khareede chale gaye unhe dobara ad dikhao (pixel + CAPI, visitors/add to cart audience, shak door karne wala naya creative: COD/delivery/exchange, buyers exclude, chhota budget + frequency pe nazar)",
+ "reel": null,
+ "reel_note": "Reel skipped: ElevenLabs credits khatam (1 character left), reset 12 Jan 2027.",
+ "carousel": {
+  "kicker": "Meta Ads",
+  "cover_lines": [
+   "Store dekha,",
+   "khareeda",
+   "nahi?"
+  ],
+  "cover_italic": "Unhe dobara ad dikhao.",
+  "cover_sub": "Retargeting ke 5 aasaan step",
+  "slides": [
+   {
+    "title": "Pixel + CAPI lagao",
+    "body": "Is ke baghair Meta ko pata hi nahi chalta ke kaun store pe aaya aur kya dekha.",
+    "fix": "Fix: Shopify mein Meta app se dono connect karo."
+   },
+   {
+    "title": "Sahi audience banao",
+    "body": "Jo log pichle 7-14 din mein product dekh ke ya cart mein daal ke chale gaye.",
+    "fix": "Fix: visitors + add to cart ki custom audience."
+   },
+   {
+    "title": "Wohi ad dobara nahi",
+    "body": "Product to woh dekh chuke. Ab unhe yaqeen chahiye: COD, delivery time, exchange.",
+    "fix": "Fix: shak door karne wala naya creative banao."
+   },
+   {
+    "title": "Buyers ko nikalo",
+    "body": "Jo khareed chuka, use wohi ad baar baar dikhana paisa zaya karna hai.",
+    "fix": "Fix: purchasers ko audience se exclude karo."
+   },
+   {
+    "title": "Chhota budget, nazar rakho",
+    "body": "Audience chhoti hoti hai, isi liye log ad se jaldi bore ho jaate hain.",
+    "fix": "Fix: frequency barhe to creative badlo."
+   }
+  ],
+  "cta_lines": [
+   "Visitors aate hain",
+   "par order"
+  ],
+  "cta_italic": "nahi karte?",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Store owner vs agency:",
+  "lines": [
+   "Client: \"Log aate hain, lete nahi\"",
+   "Me: \"Retargeting hai?\"",
+   "Client: \"Woh kya hota hai?\"",
+   "Me: \"Unhe dobara ad dikhana\"",
+   "Client: \"Main unhe jaane deta tha?\""
+  ],
+  "footer": "Tag karo us seller ko jo visitors ko \"bye\" kehta hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "",
+  "carousel": "Log store pe aate hain, product dekhte hain... aur chale jaate hain? 🛒 Zyada tar log pehli dafa mein nahi khareedte. Unhe dobara ad dikhao.\n\n✅ Pixel + CAPI connect\n✅ Visitors + add to cart audience\n✅ Naya creative: COD, delivery, exchange\n✅ Buyers ko exclude karo\n✅ Chhota budget, frequency pe nazar\n\nSwipe karo aur poora setup dekho 👉\nSave kar lo, agla campaign banate waqt kaam aayega.\nAap retargeting chalate ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #metaads #facebookads #ecommercepakistan #shopifypakistan",
+  "meme": "\"Woh kya hota hai?\" 😅 Bohat se store owners retargeting ke baare mein yahi kehte hain.\n\nJo log store pe aa ke chale gaye, woh sab se garam customer hain.\nUnhe dobara ad na dikhana = paisa chhor dena.\n\nAap ne kabhi retargeting ad chalaya hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #metaads #ecommercepakistan #onlinebusinesspakistan"
+ }
+}
