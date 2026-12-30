@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "topic": "Myths vs facts (New Year): 2027 mein ye 4 store jhoot chhor do (store ban gaya to sales khud aayengi, zyada products = zyada sales, fancy theme = zyada sales, store ek baar bana aur kaam khatam)",
+ "carousel": {
+  "kicker": "Myths vs Facts",
+  "cover_lines": ["2027 mein", "ye 4 jhoot", "chhor do."],
+  "cover_italic": "Naya saal, nayi soch.",
+  "cover_sub": "Store ke 4 myths jo sales rok rahe hain",
+  "slides": [
+   {
+    "title": "\"Store ban gaya, sales khud aayengi\"",
+    "body": "Store dukaan hai, bazaar nahi. Koi raasta na dikhaye to koi andar nahi aata.",
+    "fix": "Fact: traffic chahiye: ads + content + DMs."
+   },
+   {
+    "title": "\"Zyada products = zyada sales\"",
+    "body": "200 products mein customer confuse ho jata hai aur kuch bhi nahi leta.",
+    "fix": "Fact: 2-3 strong products pe focus karo."
+   },
+   {
+    "title": "\"Fancy theme = zyada orders\"",
+    "body": "Customer animation nahi dekhta. Saaf photos, price aur aasaan checkout dekhta hai.",
+    "fix": "Fact: fast + simple store zyada bechta hai."
+   },
+   {
+    "title": "\"Ek baar bana diya, kaam khatam\"",
+    "body": "Store kabhi complete nahi hota. Customer kahan ruk raha hai, data batata hai.",
+    "fix": "Fact: har mahine data dekh ke improve karo."
+   }
+  ],
+  "cta_lines": ["2027 mein store", "ko chalao"],
+  "cta_italic": "sahi tareeqe se.",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Store owner ki New Year resolutions:",
+  "lines": [
+   "Roz ek post karunga",
+   "Har hafte naya ad creative",
+   "Har order ka profit likhunga",
+   "Inbox reply 5 minute mein",
+   "2 Jan: \"Next week se pakka\""
+  ],
+  "footer": "Tag karo us dost ko jis ki resolutions 2 January tak chalti hain",
+  "numbered": true
+ },
+ "captions": {
+  "reel": "",
+  "carousel": "2027 aa raha hai... kya aapka store abhi bhi 2024 wale jhoot pe chal raha hai? 🤔\n\n❌ Store ban gaya, sales khud aayengi\n❌ Zyada products = zyada sales\n❌ Fancy theme = zyada orders\n❌ Ek baar bana diya, kaam khatam\n\nSwipe karo, har jhoot ka fact dekho 👉\nSave kar lo, naye saal ka plan banate waqt kaam aayega.\nIn mein se kaunsa jhoot aap ne bhi suna tha? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #shopifypakistan #ecommercepakistan #onlinebusinesspakistan #shopifystore",
+  "meme": "New Year resolutions: 1 January ko full josh, 2 January ko \"next week se\" 😅\n\nIs saal resolution nahi, system banao.\nChhota sa plan, har hafte thoda kaam.\n\nAap ki 2027 ki business resolution kya hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
