@@ -101,6 +101,19 @@ def meme(m):
 
 
 # ---------------------------------------------------------------- voiceover
+def readtime(scenes):
+    """No-voice reel (text + music): each scene stays on screen long enough to read."""
+    import soundfile as sf
+    SR = 24000; tm, t = [], 0.2
+    for i, sc in enumerate(scenes):
+        words = sum(len(str(it[0]).split()) for it in sc["items"] if it[1] not in ("btn", "num"))
+        d = max(2.0, 0.9 + 0.36 * words) + (1.2 if any(it[1] == "btn" for it in sc["items"]) else 0)
+        start = t; t += d + (0.6 if i == len(scenes) - 1 else 0.15)
+        tm.append({"vo_start": start, "vo_dur": d, "end": t})
+    sf.write(f"{OUT}/_vo.wav", np.zeros(int(t * SR), dtype=np.float32), SR)
+    return tm
+
+
 def voiceover(scenes):
     """Join the ElevenLabs voice clips (one per scene, path in scene["audio"]).
     The owner does not want any built-in/TTS voice, so a missing clip is an error."""
@@ -123,7 +136,7 @@ def voiceover(scenes):
     return tm
 
 
-def music(tm):
+def music(tm, loud=False):
     import soundfile as sf
     SR = 44100; DUR = tm[-1]["end"]; n = int(DUR * SR)
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -143,7 +156,7 @@ def music(tm):
         c = chords[int(i * step / seg) % 4]; m = c[[0, 2, 1, 3, 2, 1, 3, 2][i % 8]] + 12
         a = int(i * step * SR); L = min(n - a, int(0.5 * SR)); tt = np.arange(L) / SR
         pad[a:a + L] += 0.35 * np.sin(2 * np.pi * hz(m) * tt) * np.exp(-tt * 9)
-    pad = np.convolve(pad, np.ones(6) / 6, mode="same"); pad = pad / np.abs(pad).max() * 0.16
+    pad = np.convolve(pad, np.ones(6) / 6, mode="same"); pad = pad / np.abs(pad).max() * (0.42 if loud else 0.16)
     rng = np.random.default_rng(1)
     for x in tm[:-1]:
         L = int(0.45 * SR); a = int(x["end"] * SR) - L // 2
@@ -164,8 +177,9 @@ STY = {
 
 def reel(r):
     W, H, FPS = 1080, 1920, 30
-    tm = voiceover(r["scenes"])
-    music(tm)
+    novoice = r.get("voice") == "none"
+    tm = readtime(r["scenes"]) if novoice else voiceover(r["scenes"])
+    music(tm, loud=novoice)
     S, prev = [], 0.0
     for x, sc in zip(tm, r["scenes"]):
         off = x["vo_start"] - prev
