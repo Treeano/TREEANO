@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-01",
+ "topic": "Beginner Q&A (New Year): Daraz ya Shopify, kahan se shuru karein? (Daraz: customer pehle se, par price war, commission, brand/customer data nahi; Shopify: apna brand, apni price, customer data, par traffic khud lana parta hai; jawab: dono, Daraz se demand test, Shopify pe brand)",
+ "reel": {
+  "voice": "none",
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {
+    "items": [
+     [
+      "Daraz ya Shopify?",
+      "h",
+      0
+     ],
+     [
+      "2027 mein",
+      "h2",
+      0.3
+     ],
+     [
+      "kahan se shuru karein?",
+      "i2",
+      0.55
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Daraz pe",
+      "h",
+      0
+     ],
+     [
+      "customer pehle se hain",
+      "body",
+      0.3
+     ],
+     [
+      "par price war bhi.",
+      "i",
+      0.6
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Daraz pe",
+      "h",
+      0
+     ],
+     [
+      "brand nahi banta",
+      "i",
+      0.3
+     ],
+     [
+      "customer ka data bhi nahi",
+      "sub",
+      0.6
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Shopify pe",
+      "h",
+      0
+     ],
+     [
+      "apna brand, apni price",
+      "body",
+      0.3
+     ],
+     [
+      "apne customers ka data",
+      "body",
+      0.55
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Par Shopify pe",
+      "h",
+      0
+     ],
+     [
+      "traffic khud lana parta hai",
+      "i",
+      0.3
+     ],
+     [
+      "(ads + content)",
+      "small",
+      0.65
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Hamara jawab?",
+      "h",
+      0
+     ],
+     [
+      "Dono.",
+      "i2",
+      0.25
+     ],
+     [
+      "Daraz se test, Shopify pe brand",
+      "body",
+      0.55
+     ]
+    ]
+   },
+   {
+    "items": [
+     [
+      "Store + ads ka",
+      "h",
+      0
+     ],
+     [
+      "free audit",
+      "i",
+      0.2
+     ],
+     [
+      "",
+      "btn",
+      0.45
+     ],
+     [
+      "Shopify store + Meta ads",
+      "sub",
+      0.7
+     ]
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "kicker": "Beginner Q&A",
+  "cover_lines": [
+   "Daraz ya",
+   "Shopify?"
+  ],
+  "cover_italic": "2027 mein kahan se shuru karein?",
+  "cover_sub": "Dono ke fayde, nuqsan aur hamara jawab",
+  "slides": [
+   {
+    "title": "Daraz: fayda",
+    "body": "Customer pehle se wahan hai. Website, domain ya ads ke baghair pehla order aa sakta hai.",
+    "fix": "Best for: product ki demand test karna."
+   },
+   {
+    "title": "Daraz: nuqsan",
+    "body": "Har order pe commission, saath wale seller se price war, aur customer aap ka nahi, Daraz ka hai.",
+    "fix": "Yaad rakho: brand aur repeat customer mushkil."
+   },
+   {
+    "title": "Shopify: fayda",
+    "body": "Apna brand, apni price, apna design. Har customer ka number aur data aap ke paas.",
+    "fix": "Best for: lambi game aur repeat orders."
+   },
+   {
+    "title": "Shopify: nuqsan",
+    "body": "Store bana dene se koi nahi aata. Traffic ads aur content se khud lana parta hai.",
+    "fix": "Yaad rakho: store + ads saath chalte hain."
+   },
+   {
+    "title": "Hamara jawab: dono",
+    "body": "Daraz pe product ki demand check karo. Jo chal jaye, us ka brand Shopify pe banao.",
+    "fix": "Plan: Daraz se test, Shopify pe scale."
+   }
+  ],
+  "cta_lines": [
+   "Shopify pe shift",
+   "hona hai?"
+  ],
+  "cta_italic": "Pehle audit karwa lo.",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Naya seller, Daraz se Shopify tak:",
+  "lines": [
+   "Daraz pe pehla order aaya",
+   "\"Ab apna store banata hoon\"",
+   "Shopify store live ho gaya",
+   "Pehle hafte visitors: 3",
+   "Teeno main, ammi aur bhai"
+  ],
+  "footer": "Tag karo us dost ko jis ka store sirf ghar wale dekhte hain",
+  "numbered": true
+ },
+ "captions": {
+  "reel": "Daraz ya Shopify? 2027 mein online business kahan se shuru karein? 🤔\n\nDaraz: customer pehle se hain, par price war aur brand nahi banta.\nShopify: apna brand, apni price, par traffic khud lana parta hai.\n\nHamara jawab: dono.\nDaraz se test, Shopify pe brand. ✅\n\nAap abhi kahan bech rahe ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #shopifypakistan #darazseller #ecommercepakistan #onlinebusinesspakistan",
+  "carousel": "Daraz ya Shopify? Naye saal ka sab se common sawal, seedha jawab 👇\n\n✅ Daraz: customer ready, demand test karna aasaan\n❌ Daraz: commission, price war, brand nahi banta\n✅ Shopify: apna brand, apni price, customer data\n❌ Shopify: traffic khud lana parta hai\n\nSwipe karo, hamara jawab last slide pe 👉\nSave kar lo, business shuru karte waqt kaam aayega.\nAap Daraz pe ho ya Shopify pe? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #shopifypakistan #darazseller #ecommercepakistan #onlinebusinesspakistan",
+  "meme": "Store live ho gaya... visitors sirf ghar wale 😅\n\nShopify store banana pehla qadam hai.\nCustomer laana doosra, aur asal kaam wahi hai: ads + content.\n\nAap ke store ka pehla visitor kaun tha? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #shopifypakistan #onlinebusinesspakistan"
+ }
+}
