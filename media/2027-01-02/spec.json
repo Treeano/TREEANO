@@ -1,0 +1,51 @@
+{
+ "date": "2027-01-02",
+ "topic": "Pakistani ecommerce reality: kamzor packing se parcel toot/kharab ho ke pohnchta hai aur return aata hai (shopper bag nahi mazboot box/flyer + bubble wrap, packing se pehle size/color check, packing ki photo/video saboot ke liye, andar chhota card: shukriya + exchange/WhatsApp number)",
+ "reel": {
+  "voice": "none",
+  "button": "DM \"AUDIT\"",
+  "scenes": [
+   {"items": [["Product acha tha...", "h", 0], ["parcel toot ke pohncha.", "i2", 0.4]]},
+   {"items": [["Customer ne", "h", 0], ["parcel wapas kar diya.", "i", 0.3], ["Courier ka kharcha: aap ka", "sub", 0.6]]},
+   {"items": [["Packing sirf box nahi,", "h", 0], ["aap ka brand hai.", "i2", 0.4]]},
+   {"items": [["1", "num", 0], ["Shopper bag nahi, mazboot box ya flyer", "body", 0.25]]},
+   {"items": [["2", "num", 0], ["Packing se pehle size aur color check", "body", 0.25]]},
+   {"items": [["3", "num", 0], ["Packing ki photo rakho, saboot ke liye", "body", 0.25]]},
+   {"items": [["4", "num", 0], ["Andar chhota card: shukriya + WhatsApp number", "body", 0.25]]},
+   {"items": [["Returns kam karne hain?", "h", 0], ["Free audit", "i", 0.2], ["", "btn", 0.45], ["Shopify store + Meta ads", "sub", 0.7]]}
+  ]
+ },
+ "carousel": {
+  "kicker": "COD reality",
+  "cover_lines": ["Sasti", "packing,", "mehenga loss"],
+  "cover_italic": "Parcel toota, order wapas.",
+  "cover_sub": "4 packing galtiyan jo returns barhati hain",
+  "slides": [
+   {"title": "Sirf shopper bag", "body": "Courier ke 3-4 din ke safar mein parcel dabta, bheegta aur toot-ta hai. Kharab cheez = refusal.", "fix": "Fix: mazboot box ya flyer, nazuk cheez pe bubble wrap."},
+   {"title": "Bina check packing", "body": "Galat size ya galat color chala gaya? Return bhi aayega aur courier ka kharcha dono taraf.", "fix": "Fix: order slip se milao, size aur color double check."},
+   {"title": "Koi saboot nahi", "body": "Customer kahe \"cheez kam thi\" ya \"toota hua aaya\", aap ke paas dikhane ko kuch nahi.", "fix": "Fix: packing ki photo ya chhoti video rakh lo."},
+   {"title": "Andar sirf product", "body": "Na shukriya, na exchange ka tareeqa, na rabte ka number. Customer dobara yaad nahi rakhta.", "fix": "Fix: chhota card: shukriya + exchange info + WhatsApp number."}
+  ],
+  "cta_lines": ["Returns kam", "karne hain?"],
+  "cta_italic": "Pehle audit karwa lo.",
+  "cta_body": "Free mein check kar dete hain: store + ads.",
+  "cta_button": "DM \"AUDIT\""
+ },
+ "meme": {
+  "title": "Shopper bag mein bheja gaya parcel:",
+  "lines": [
+   "Din 1: sab se neeche",
+   "Din 2: upar 40 aur parcel",
+   "Din 3: raaste mein barish",
+   "Din 4: rider ne phenk ke diya",
+   "Customer: \"Ye kya bheja hai?\""
+  ],
+  "footer": "Tag karo us seller ko jo abhi bhi shopper bag mein bhejta hai",
+  "numbered": false
+ },
+ "captions": {
+  "reel": "Product acha tha... par parcel toot ke pohncha 📦💥\n\nCustomer ne parcel wapas kar diya.\nCourier ka kharcha bhi aap ka.\n\n4 packing rules:\n1. Shopper bag nahi, mazboot box ya flyer\n2. Packing se pehle size aur color check\n3. Packing ki photo rakho, saboot ke liye\n4. Andar chhota card: shukriya + WhatsApp number\n\nAap kis cheez mein packing karte ho? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #codpakistan #shopifypakistan #onlinebusinesspakistan",
+  "carousel": "Sasti packing, mehenga loss 📦 Parcel toota, order wapas, kharcha aap ka.\n\n4 packing galtiyan jo returns barhati hain:\n❌ Sirf shopper bag\n❌ Bina check packing\n❌ Koi saboot nahi\n❌ Andar sirf product\n\nHar slide pe fix bhi hai 👉\nSave kar lo, agla order pack karte waqt kaam aayega.\nAap ka sab se bura packing wala tajurba? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercepakistan #codpakistan #shopifypakistan #onlinebusinesspakistan",
+  "meme": "Shopper bag mein parcel bhejne walo, ye aap ke liye hai 😅📦\n\n4 din ka safar, 40 parcel upar, raaste mein barish.\nPhir customer pooche: \"Ye kya bheja hai?\"\n\nMazboot box sasta parta hai, return mehenga.\nAap ka parcel kis haal mein pohnchta hai? Comment karo 👇\n\nDM karo \"AUDIT\", free store + ads audit 🔍\n\n#wedoecom #ecommercememes #ecommercepakistan #codpakistan #onlinebusinesspakistan"
+ }
+}
